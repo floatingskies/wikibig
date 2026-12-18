@@ -1,0 +1,2 @@
+template = "pages/app_show.html"
+collection = "apps"

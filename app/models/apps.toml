@@ -1,0 +1,6 @@
+# Coleção dos apps do catálogo oficial do BigLinux.
+source = "content/apps"
+route = "/apps/:slug"
+sort_by = "order"
+order = "asc"
+title = "Apps"

@@ -1,0 +1,130 @@
+# Wiki BigLinux — site estático feito com Rust on Rush.
+#
+# base_url é o caminho onde o site é publicado:
+#   "/"               prévia local
+#   "/wikibig"        GitHub Pages de projeto
+#
+# O workflow de deploy passa --base-url, então este valor serve para a prévia.
+base_url = "/"
+title = "Wiki BigLinux"
+description = "Wiki independente sobre o BigLinux: história desde 2004, recursos, apps, repositórios, pessoas, BigCommunity e como contribuir."
+lang = "pt-BR"
+default_language = "pt-BR"
+content_language = "pt-BR"
+
+[[routes]]
+path = "/"
+controller = "home"
+title = "Início"
+nav = true
+description = "O guia brasileiro do BigLinux: história, recursos, apps, repositórios, pessoas e comunidade."
+
+[[routes]]
+path = "/guia"
+controller = "guia"
+title = "Guia"
+nav = true
+description = "Guia rápido do BigLinux: primeiros passos para iniciantes, trilha para avançados, comandos essenciais e mapa da wiki."
+
+[[routes]]
+path = "/historia"
+controller = "historia"
+title = "História"
+nav = true
+description = "A história do BigLinux desde 2004: Kurumin, desktop 3D, BigBashView, Deepin, BTRFS e a base Manjaro/Arch."
+
+[[routes]]
+path = "/arch-manjaro"
+controller = "arch_manjaro"
+title = "Base Arch/Manjaro"
+nav = true
+description = "Como Arch Linux, Manjaro e BigLinux se encaixam: rolling release, pacman, mhwd, kernels, BTRFS+ZSTD e o que o BigLinux adiciona."
+
+[[routes]]
+path = "/pacman-pamac"
+controller = "pacotes"
+title = "Pacman e Pamac"
+nav = true
+description = "Pacman, o novo Pamac 12.5 refeito por BigBruno, Big Store, AUR, Flatpak e AppImage: comandos e componentes do BigLinux."
+
+[[routes]]
+path = "/desktops"
+controller = "desktops"
+title = "Desktops"
+nav = true
+description = "KDE Plasma no BigLinux e XFCE, GNOME e Cinnamon no BigCommunity: versões, diferenças, layouts e qual escolher."
+
+[[routes]]
+path = "/recursos"
+controller = "recursos"
+title = "Recursos"
+nav = false
+description = "O que o BigLinux traz pronto: Central de Controle, BTRFS, Big Store, drivers, IA local, temas, webapps e mais."
+
+[[routes]]
+path = "/apps"
+controller = "apps_index"
+title = "Apps"
+nav = true
+description = "Catálogo dos apps do BigLinux: o que cada um faz, em que linguagem foi feito e onde está o código."
+
+[[routes]]
+path = "/apps/:slug"
+controller = "apps_show"
+title = "App"
+description = "Detalhes de um app do ecossistema BigLinux."
+
+[[routes]]
+path = "/repositorios"
+controller = "repositorios"
+title = "Repositórios"
+nav = false
+description = "Como funcionam os repositórios pacman do BigLinux: biglinux-priority, testing, stable e extra."
+
+[[routes]]
+path = "/pessoas"
+controller = "pessoas"
+title = "Pessoas"
+nav = true
+description = "Criadores, desenvolvedores, voluntários e contribuidores que mantêm o BigLinux e o BigCommunity de pé."
+
+[[routes]]
+path = "/bigcommunity"
+controller = "bigcommunity"
+title = "BigCommunity"
+nav = true
+description = "A edição comunitária do BigLinux com XFCE, GNOME e Cinnamon, repositório próprio e time de voluntários."
+
+[[routes]]
+path = "/novidades"
+controller = "novidades"
+title = "Novidades"
+nav = true
+description = "Tudo o que mudou no BigLinux e no BigCommunity de 2025 até dezembro de 2026: novos apps, Pamac 12.5, kernels, ISOs e melhorias."
+
+[[routes]]
+path = "/projetos-antigos"
+controller = "projetos_antigos"
+title = "Projetos antigos"
+nav = false
+description = "Museu do BigLinux: Kurumin, desktop 3D, Kommander, BigBashView, Big-Desktop, Kaiana, Big Store e o que sobrou vivo."
+
+[[routes]]
+path = "/contribuir"
+controller = "contribuir"
+title = "Contribuir"
+nav = true
+description = "Como ajudar o BigLinux com código, tradução, documentação, testes, suporte, conteúdo ou doação."
+
+[[routes]]
+path = "/linguagens"
+controller = "linguagens"
+title = "Linguagens"
+nav = true
+description = "Python, Rust e GTK4/Libadwaita: as linguagens e ferramentas recomendadas para desenvolver no BigLinux."
+
+[[routes]]
+path = "/fontes"
+controller = "fontes"
+title = "Fontes"
+description = "Links oficiais e referências usados para montar esta wiki independente."

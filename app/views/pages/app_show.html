@@ -1,0 +1,42 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / <a href="{{ url('/apps') }}">Apps</a> / {{ item.title }}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="back-link"><a href="{{ url('/apps') }}">← Voltar para todos os apps</a></p>
+
+      <header class="app-hero accent-{{ item.accent }}">
+        <span class="app-icon big" aria-hidden="true">{{ item.icon }}</span>
+        <div>
+          <div class="chip-row">
+            <span class="tag">{{ item.category }}</span>
+            <span class="tag green">{{ item.lang }}</span>
+            {% if item.status %}<span class="tag yellow">{{ item.status }}</span>{% endif %}
+          </div>
+          <h1>{{ item.title }}</h1>
+          <p class="lead">{{ item.summary }}</p>
+          <div class="actions">
+            <a class="button" href="{{ item.repo }}">Ver no GitHub</a>
+            <a class="button ghost" href="{{ url('/apps') }}">Todos os apps</a>
+            <a class="button ghost" href="{{ url('/contribuir') }}">Como contribuir</a>
+          </div>
+        </div>
+      </header>
+
+      <article class="prose app-prose">
+        {{ content_html | safe }}
+        <hr>
+        <p class="note">
+          Código: <a href="{{ item.repo }}">{{ item.repo }}</a> ·
+          Categoria: {{ item.category }} · Stack: {{ item.lang }}
+        </p>
+      </article>
+    </div>
+  </section>
+{% endblock %}

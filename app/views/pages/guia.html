@@ -1,0 +1,184 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Guia</p>
+      <p class="eyebrow">Comece por aqui</p>
+      <h1>Um guia para quem chegou hoje. E para quem já mexe em tudo.</h1>
+      <p class="lead">
+        O BigLinux é baseado no Manjaro, que é baseado no Arch Linux. Isso
+        significa pacman, atualização contínua e liberdade para montar o sistema
+        do seu jeito. A parte boa é que o Big adiciona uma camada de ferramentas
+        gráficas para você não precisar decorar comando nenhum.
+      </p>
+      <div class="actions">
+        <a class="button" href="{{ url('/pacman-pamac') }}">Ver comandos e Pamac</a>
+        <a class="button ghost" href="{{ url('/arch-manjaro') }}">Entender a base</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Primeiros passos</p>
+          <h2>Seu primeiro dia no BigLinux.</h2>
+          <ol class="source-list">
+            <li><strong>Atualize tudo.</strong> Use o Pamac pelo menu de atualizações ou rode <code>sudo pacman -Syu</code> no terminal. Nunca faça atualização parcial.</li>
+            <li><strong>Abra o BigControlCenter.</strong> Ali estão as ferramentas do BigLinux: drivers, temas, swap, webapps, restauração de configurações e mais.</li>
+            <li><strong>Resolva o hardware primeiro.</strong> O <a href="{{ url('/apps/biglinux-driver-manager') }}">Big Driver Manager</a> instala drivers NVIDIA/Mesa, kernels e firmware.</li>
+            <li><strong>Deixe a cara com a sua cara.</strong> O <a href="{{ url('/apps/biglinux-themes-gui') }}">Theme Manager</a> troca tema claro/escuro e escolhe entre seis layouts de desktop.</li>
+            <li><strong>Instale programas pelo Pamac.</strong> O novo Pamac cuida de pacotes nativos, AUR, Flatpak e AppImage. O antigo Big Store foi aposentado.</li>
+            <li><strong>Ative o swap inteligente.</strong> O <a href="{{ url('/apps/biglinux-systemd-swap-gui') }}">Swap Manager</a> configura ZRAM, zswap e swap em arquivo pensando na sua RAM.</li>
+            <li><strong>Saiba voltar atrás.</strong> O sistema usa BTRFS com ZSTD e snapshots. Configure o Timeshift e, se o GRUB sumir, use o <a href="{{ url('/apps/biglinux-grub-restore') }}">BigLinux GRUB Restore</a> pelo Live USB.</li>
+            <li><strong>Entre na comunidade.</strong> Dúvidas no <a href="https://forum.biglinux.com.br/">fórum</a> e no <a href="https://t.me/biglinux">Telegram</a>. Sugestões viram recursos de verdade.</li>
+          </ol>
+          <div class="callout green">
+            <strong>Regra de ouro:</strong> leia os avisos antes de uma atualização
+            grande, nunca rode <code>pacman -Sy pacote</code> e não interrompa o
+            <code>pacman -Syu</code> no meio.
+          </div>
+        </div>
+
+        <div class="panel">
+          <p class="eyebrow">Trilha avançada</p>
+          <h2>Para quem gosta de terminal e entende o risco.</h2>
+          <ol class="source-list">
+            <li><strong>Base do sistema:</strong> entenda a pilha Arch → Manjaro → BigLinux e os branches de atualização em <a href="{{ url('/arch-manjaro') }}">Base Arch/Manjaro</a>.</li>
+            <li><strong>Pacotes:</strong> domine <code>pacman</code>, o novo <a href="{{ url('/pacman-pamac') }}">Pamac 12.5</a>, <code>pamac-installer</code> e o repositório <code>biglinux-extra</code> em <a href="{{ url('/pacman-pamac') }}">Pacman e Pamac</a>.</li>
+            <li><strong>Repositórios:</strong> veja a ordem de prioridade e como usar <code>biglinux-testing</code> com segurança em <a href="{{ url('/repositorios') }}">Repositórios</a>.</li>
+            <li><strong>Kernels:</strong> o BigLinux usa a família <code>linux-big</code> (base CachyOS) e permite vários kernels lado a lado. Escolha pelo Big Driver Manager ou por <code>pacman -Ss linux-big</code>.</li>
+            <li><strong>Armazenamento:</strong> BTRFS, subvolumes, snapshots e compressão ZSTD. Antes de mexer, entenda como restaurar.</li>
+            <li><strong>Áudio e vídeo:</strong> PipeWire manda no som; o <a href="{{ url('/apps/biglinux-noise-reduction-pipewire') }}">BigLinux Microphone</a> usa modelos de IA no PipeWire.</li>
+            <li><strong>Serviços:</strong> systemd, D-Bus, polkit e nftables aparecem nos apps do Big (por exemplo, controle parental e swap).</li>
+            <li><strong>Código:</strong> escolha Python ou Rust + GTK4 em <a href="{{ url('/linguagens') }}">Linguagens</a> e mande seu primeiro PR.</li>
+          </ol>
+          <p class="actions">
+            <a class="button" href="{{ url('/linguagens') }}">Stack recomendada</a>
+            <a class="button ghost" href="{{ url('/projetos-antigos') }}">Legado do projeto</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Cola rápida</p>
+        <h2>Comandos que você vai usar hoje.</h2>
+        <p class="lead">
+          A referência completa, com o que cada comando faz e os cuidados, está
+          na página <a href="{{ url('/pacman-pamac') }}">Pacman e Pamac</a>.
+        </p>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Para quê</th><th>Comando</th><th>Observação</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Atualizar o sistema</td><td><code>sudo pacman -Syu</code></td><td>Atualização completa. Nunca use <code>-Sy pacote</code>.</td></tr>
+            <tr><td>Atualizar pelo Pamac</td><td><code>pamac update</code></td><td>Também disponível na interface gráfica.</td></tr>
+            <tr><td>Instalar pacote</td><td><code>sudo pacman -S pacote</code></td><td>Repositórios oficiais e do BigLinux.</td></tr>
+            <tr><td>Instalar pelo Pamac</td><td><code>pamac install pacote</code></td><td>Também acessa AUR e Flatpak conforme os plugins.</td></tr>
+            <tr><td>Buscar pacote</td><td><code>pacman -Ss termo</code></td><td>Nome e descrição nos repositórios.</td></tr>
+            <tr><td>Remover com dependências</td><td><code>sudo pacman -Rns pacote</code></td><td>Remove o pacote, dependências não usadas e configurações.</td></tr>
+            <tr><td>Ver informações do Pacote</td><td><code>pacman -Si pacote</code></td><td>Versão, repositório, dependências e tamanho.</td></tr>
+            <tr><td>Atualizar Flatpaks</td><td><code>flatpak update</code></td><td>Flatpak é independente do pacman.</td></tr>
+            <tr><td>Limpar cache do pacman</td><td><code>sudo pacman -Sc</code></td><td>Remove pacotes antigos do cache.</td></tr>
+            <tr><td>Listar órfãos</td><td><code>pacman -Qdtq</code></td><td>Confira a lista antes de remover qualquer coisa.</td></tr>
+            <tr><td>Drivers e kernels</td><td><code>big-drivers</code></td><td>CLI do Big Driver Manager. A GUI faz o mesmo com mais segurança.</td></tr>
+            <tr><td>Versão do sistema</td><td><code>cat /etc/os-release</code></td><td>Mostra a identificação da distribuição.</td></tr>
+            <tr><td>Kernel em uso</td><td><code>uname -r</code></td><td>Confira depois de trocar de kernel.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Mapa da wiki</p>
+        <h2>Tudo o que você precisa saber, organizado.</h2>
+      </div>
+      <div class="card-grid">
+        <a class="card tilt" data-tilt href="{{ url('/arch-manjaro') }}">
+          <div class="card-icon" aria-hidden="true">🧱</div>
+          <h3>Base Arch/Manjaro</h3>
+          <p>Rolling release, mhwd, kernels, BTRFS e o que o BigLinux acrescenta.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/pacman-pamac') }}">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>Pacman e Pamac</h3>
+          <p>Comandos, novo Pamac 12.5 do BigBruno, AUR, Flatpak e AppImage.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/desktops') }}">
+          <div class="card-icon" aria-hidden="true">🖥️</div>
+          <h3>Desktops</h3>
+          <p>KDE Plasma, XFCE, GNOME e Cinnamon: qual escolher e o que muda.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/recursos') }}">
+          <div class="card-icon" aria-hidden="true">✨</div>
+          <h3>Recursos</h3>
+          <p>As ferramentas que vêm prontas e o que cada uma resolve.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/repositorios') }}">
+          <div class="card-icon" aria-hidden="true">🗂️</div>
+          <h3>Repositórios</h3>
+          <p>priority, testing, stable e extra: 792 pacotes e a ordem do pacman.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/apps') }}">
+          <div class="card-icon" aria-hidden="true">🧩</div>
+          <h3>Apps</h3>
+          <p>Catálogo com 30 apps: os 21 oficiais e os novatos de 2025–2026.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/novidades') }}">
+          <div class="card-icon" aria-hidden="true">🆕</div>
+          <h3>Novidades 2025–2026</h3>
+          <p>Tudo o que mudou recentemente, de zswap ao Layout Switcher.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/projetos-antigos') }}">
+          <div class="card-icon" aria-hidden="true">🏛️</div>
+          <h3>Projetos antigos</h3>
+          <p>Kurumin, desktop 3D, Kommander, BigBashView, Kaiana e Big Store.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/pessoas') }}">
+          <div class="card-icon" aria-hidden="true">🧑‍💻</div>
+          <h3>Pessoas</h3>
+          <p>Mantenedores, voluntários e os contribuidores que apareceram agora.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/bigcommunity') }}">
+          <div class="card-icon" aria-hidden="true">🦉</div>
+          <h3>BigCommunity</h3>
+          <p>Edições XFCE, GNOME e Cinnamon, ISOs Taliabu e apps da comunidade.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/contribuir') }}">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>Contribuir</h3>
+          <p>Seu primeiro PR, tradução, teste, conteúdo ou doação.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/fontes') }}">
+          <div class="card-icon" aria-hidden="true">📚</div>
+          <h3>Fontes</h3>
+          <p>De onde veio cada informação desta wiki independente.</p>
+          <span class="card-arrow">Abrir →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+{% endblock %}

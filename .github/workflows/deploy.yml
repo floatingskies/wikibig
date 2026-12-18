@@ -1,0 +1,73 @@
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # The rush CLI is not published on crates.io; install it from the framework.
+  RUSH_GIT: https://github.com/floatingskies/trails-and-rush
+  # Bump this to force a fresh CLI install when the cache is stale.
+  CACHE_VERSION: "1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The CLI is installed once and reused: `cargo install` takes minutes.
+      - name: Cache rush CLI
+        uses: actions/cache@v4
+        with:
+          path: ~/.rush-tools
+          key: rush-cli-${{ runner.os }}-${{ env.CACHE_VERSION }}-${{ env.RUSH_GIT }}
+
+      - name: Install rush
+        run: |
+          if [ ! -x "$HOME/.rush-tools/bin/rush" ]; then
+            # `cargo install --git` cannot take --path, so clone and build.
+            git clone --depth 1 "$RUSH_GIT" "$HOME/.rush-tools/src"
+            cargo install --path "$HOME/.rush-tools/src/rust-on-rush" --root "$HOME/.rush-tools" --locked
+          fi
+          echo "$HOME/.rush-tools/bin" >> "$GITHUB_PATH"
+          "$HOME/.rush-tools/bin/rush" --version
+
+      - name: Build site
+        run: |
+          # Project pages live at /<repo>/; user pages (<owner>.github.io) live at /.
+          REPO="${{ github.event.repository.name }}"
+          OWNER="${{ github.repository_owner }}"
+          if [ "$REPO" = "${OWNER}.github.io" ]; then
+            BASE="/"
+          else
+            BASE="/$REPO"
+          fi
+          echo "base_url=$BASE"
+          rush build --base-url "$BASE"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

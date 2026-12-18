@@ -1,0 +1,128 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Fontes</p>
+      <p class="eyebrow">Transparência</p>
+      <h1>De onde veio cada informação.</h1>
+      <p class="lead">
+        Esta wiki é independente e não tem afiliação, endosso ou patrocínio do
+        projeto BigLinux. O conteúdo foi organizado a partir de fontes públicas
+        oficiais e comunitárias, consultadas em dezembro de 2026.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Site oficial</p>
+          <h2>BigLinux</h2>
+          <ul class="source-list">
+            <li><a href="https://www.biglinux.com.br/pt-br">Página inicial</a> — catálogo de 21 apps oficiais, números de 2026, 238 ferramentas exclusivas, 32 idiomas e voluntários.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/about">O que é o BigLinux</a> — base Manjaro/Arch, objetivos, FAQ e lista de voluntários.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/about/timeline">O BigLinux ao longo dos anos</a> — linha do tempo 2004–2026.</li>
+            <li><a href="https://www.biglinux.com.br/recursos">Recursos</a> — Central de Controle, Big Store, BTRFS, drivers, temas e layouts.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/community">Comunidade</a> — fórum, Telegram, GitHub, BigCommunity, voluntários e conteúdo comunitário.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/contribute">Contribuir</a> — doação, participação e software livre.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/contribute/participate">Participe do Projeto</a> — código, conteúdo, suporte, tradução, testes.</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/download">Baixar</a> — requisitos e opções de download.</li>
+            <li><a href="https://www.biglinux.com.br/ja-temos-uma-versao-beta-do-biglinux-com-base-manjaro">Beta com base Manjaro (2022)</a> — migração para Manjaro/Arch.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Wiki e comunidade</p>
+          <h2>Wiki, fórum e BigCommunity</h2>
+          <ul class="source-list">
+            <li><a href="https://wiki.biglinux.com.br/pt-br/historia-do-biglinux">Wiki BigLinux — A História do BigLinux</a> — texto detalhado de 2004 a 2019.</li>
+            <li><a href="https://wiki.biglinux.com.br/pt-br/home">Wiki BigLinux — página inicial</a> — documentação mantida pela BigComunidade.</li>
+            <li><a href="https://forum.biglinux.com.br/">Fórum BigLinux</a> — discussões da comunidade, incluindo a migração de base.</li>
+            <li><a href="https://communitybig.org/">BigCommunity</a> — edições XFCE, GNOME e Cinnamon, repositório próprio e voluntários.</li>
+            <li><a href="https://communitybig.org/notas-de-lancamento/">Notas de lançamento do BigCommunity</a> — novidades de 2025 e 2026, ISOs Taliabu e Powerful Cinnamon.</li>
+            <li><a href="https://communitybig.org/download/">Download do BigCommunity</a> — ISOs comunitárias.</li>
+            <li><a href="https://www.patreon.com/bigcommunity">Patreon do BigCommunity</a></li>
+            <li><a href="https://t.me/biglinux">Telegram BigLinux</a> e <a href="https://t.me/BigLinuxCommunity">Telegram BigCommunity</a></li>
+            <li><a href="https://www.youtube.com/@BigLinuxx">YouTube @BigLinuxx</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Código e pacotes</p>
+          <h2>GitHub e repositórios</h2>
+          <ul class="source-list">
+            <li><a href="https://github.com/biglinux">github.com/biglinux</a> — organização principal, com cerca de 290 repositórios públicos.</li>
+            <li><a href="https://github.com/big-comm">github.com/big-comm</a> — organização do BigCommunity.</li>
+            <li><a href="https://github.com/biglinux/biglinux-mirrorlist">biglinux-mirrorlist</a> — ordem e configuração dos repositórios pacman.</li>
+            <li><a href="https://github.com/biglinux/iso-profiles">iso-profiles</a> — descrição das ISOs e pipeline de build com openQA.</li>
+            <li><a href="https://github.com/biglinux/bigbashview">bigbashview</a> — BigBashView e documentação.</li>
+            <li><a href="https://github.com/biglinux/biglinux-keyring">biglinux-keyring</a> — chave de confiança dos pacotes.</li>
+            <li><a href="https://github.com/biglinux/big-kernel">big-kernel</a> — kernel linux-big baseado em CachyOS.</li>
+            <li><a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> — índice dos repositórios priority, testing, stable e extra (contagens de 18/12/2026), incluindo pamac 12.5.0-4.</li>
+            <li><a href="https://github.com/biglinux/pamac">github.com/biglinux/pamac</a> — novo Pamac 12.5 em Rust/Cargo + GTK4.</li>
+            <li><a href="https://repo.communitybig.org/">repo.communitybig.org</a> — repositório do BigCommunity (114 pacotes em 18/12/2026).</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Catálogo de apps</p>
+          <h2>Páginas oficiais usadas</h2>
+          <p class="note">Cada app desta wiki tem uma página própria. As informações de função, funcionalidades e detalhes técnicos vieram das páginas oficiais do catálogo:</p>
+          <ul class="source-list">
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-audio-converter">Big Audio Converter</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-video-converter">Big Video Converter</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-video-player">Big Video Player</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-audio-player">Big Audio Player</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-hardware-info">Big Hardware Info</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-network-info">Big Network Info</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/bignetscreen">BigNetScreen</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/big-parental-controls">Big Parental Controls</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/bigcam">BigCam</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/bigcontrolcenter">BigControlCenter</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-config">Restaurar Configurações</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-driver-manager">Big Driver Manager</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-grub-restore">BigLinux GRUB Restore</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-noise-reduction-pipewire">BigLinux Microphone</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-settings">Ajustes Gerais</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-systemd-swap-gui">BigLinux Swap Manager</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-themes-gui">BigLinux Theme Manager</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-webapps">Big WebApps</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/biglinux-welcome">BigLinux Welcome</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/bigocrpdf">BigOCRPDF</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/apps/ashyterm">Ashyterm</a></li>
+          </ul>
+          <p class="note">Páginas dos 9 novos apps do ecossistema (GitHub do BigLinux e do BigCommunity):</p>
+          <ul class="source-list">
+            <li><a href="https://github.com/biglinux/big-remote-play">Big Remote Play</a></li>
+            <li><a href="https://github.com/big-comm/gnome-shell-big-shot">Big Shot</a> e <a href="https://github.com/big-comm/cinnamon-big-shot">versão Cinnamon</a></li>
+            <li><a href="https://github.com/big-comm/ashypass">Ashy Pass</a></li>
+            <li><a href="https://github.com/big-comm/ashywall">AshyWall</a></li>
+            <li><a href="https://github.com/biglinux/bigrecorder">BigRecorder</a></li>
+            <li><a href="https://github.com/big-comm/gnome-shell-extension-big-clipboard">Big Clipboard</a></li>
+            <li><a href="https://github.com/big-comm/appimage-creator">AppImage Creator</a></li>
+            <li><a href="https://github.com/big-comm/tac-writer">Tac Writer</a></li>
+            <li><a href="https://github.com/big-comm/big-gnome-center">Big Gnome Center</a></li>
+            <li><a href="https://github.com/big-comm/ashyterm">Ashyterm (repositório atual)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Nota:</strong> esta wiki foi montada em 18 de dezembro de 2026.
+        Números de pacotes, versões e apps mudam com o tempo. Se algo estiver
+        diferente no site oficial, o site oficial manda.
+      </div>
+      <div class="callout green">
+        <strong>Logo:</strong> o arquivo <code>assets/biglinux-logo.svg</code> é o
+        logotipo oficial do BigLinux, obtido em <a href="https://biglinux.com.br/favicon.svg">biglinux.com.br/favicon.svg</a>,
+        e é usado apenas para identificar o projeto. Esta wiki é independente e
+        não tem afiliação, endosso ou patrocínio do BigLinux.
+      </div>
+    </div>
+  </section>
+{% endblock %}

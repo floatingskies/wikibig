@@ -1,0 +1,148 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Linguagens</p>
+      <p class="eyebrow">Python · Rust · GTK4</p>
+      <h1>Python, Rust e GTK4: a trinca do Big.</h1>
+      <p class="lead">
+        A organização do BigLinux no GitHub tem Python, Shell e Rust entre as
+        linguagens principais. Nos apps modernos, a combinação mais comum é
+        <strong>GTK4 + Libadwaita</strong> na interface e <strong>Python ou Rust</strong>
+        na lógica. Veja qual escolher para cada tipo de projeto.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🐍</div>
+          <h3>Python</h3>
+          <p>
+            Primeira escolha para apps de sistema em GTK4/Libadwaita. Escreve
+            rápido, tem biblioteca para tudo e integra bem com ferramentas do
+            BigLinux. É a linguagem de Big Hardware Info, Big Network Info,
+            BigCam, BigOCRPDF, Big Driver Manager, Big Video Converter e Big Audio
+            Converter.
+          </p>
+          <div class="chip-row"><span class="tag green">Rápido de escrever</span><span class="tag">GTK4 + Libadwaita</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🦀</div>
+          <h3>Rust</h3>
+          <p>
+            Escolha quando performance, binário nativo e segurança de memória
+            importam. Aparece no Big Video Player, Big Audio Player, BigNetScreen,
+            BigLinux Microphone, BigRecorder, biglinux-systemd-swap, bibliotecas
+            nativas e no <strong>Pamac 12.5</strong>, refeito por BigBruno com
+            build em Rust/Cargo e interface GTK4/Libadwaita.
+          </p>
+          <div class="chip-row"><span class="tag">Performance</span><span class="tag green">GTK4 + libadwaita</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🪟</div>
+          <h3>GTK4 + Libadwaita</h3>
+          <p>
+            É o kit de interface padrão dos apps modernos do BigLinux, incluindo o
+            Pamac 12.5 (<code>pamac-gtk</code>) e quase todos os apps novos do
+            BigCommunity. Traz componentes nativos, acessibilidade, suporte a telas
+            pequenas e visual consistente, além da integração com o tema do sistema.
+          </p>
+          <div class="chip-row"><span class="tag yellow">Interface</span><span class="tag">Acessível</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Escolhendo a stack</p>
+        <h2>Python ou Rust?</h2>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Critério</th><th>Python</th><th>Rust</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Velocidade de desenvolvimento</td><td>Muito rápida</td><td>Média</td></tr>
+            <tr><td>Desempenho e consumo</td><td>Bom para ferramentas e interfaces</td><td>Excelente para processamento pesado</td></tr>
+            <tr><td>Binário e distribuição</td><td>Precisa de Python + dependências</td><td>Binário nativo, menos dependências</td></tr>
+            <tr><td>Segurança de memória</td><td>Responsabilidade do código</td><td>Garantida pelo compilador</td></tr>
+            <tr><td>Exemplos no Big</td><td>BigCam, BigOCRPDF, Driver Manager, Big Hardware Info, Ashyterm, Big Gnome Center</td><td>Big Video Player, Big Audio Player, BigNetScreen, Microphone, BigRecorder, Pamac 12.5</td></tr>
+            <tr><td>Combine com</td><td>GTK4, Libadwaita, PyGObject</td><td>GTK4, libadwaita, libmpv, PipeWire</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout green">
+        <strong>Regra prática:</strong> se o app é uma janela que chama comandos,
+        lê arquivos e mostra dados, Python resolve. Se ele decodifica mídia em
+        tempo real, indexa arquivos, mexe com áudio ou precisa de binário
+        pequeno e rápido, vá de Rust.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Stack de um app Big</p>
+          <h2>Como as peças se encaixam.</h2>
+          <pre class="code-block"><code>Interface   GTK4 + Libadwaita (Python ou Rust)
+Lógica      Python (rapidez) ou Rust (performance)
+Sistema     pacman, systemd, PipeWire, D-Bus, polkit
+Empacote    PKGBUILD → biglinux-stable/testing/extra
+Distribua   pacman · Flatpak · AppImage</code></pre>
+          <p class="note">Muitos apps separam a interface do núcleo. O Big Driver Manager, por exemplo, tem um pacote gráfico em GTK4 e um pacote de linha de comando (<code>big-drivers</code>) sem dependências gráficas, usado no Live, no instalador e no boot.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Além da trinca</p>
+          <h2>O que mais aparece no código.</h2>
+          <ul class="source-list">
+            <li><strong>Shell:</strong> scripts de integração, PKGBUILD, ISO profiles, configuração de sistema e correções rápidas.</li>
+            <li><strong>BigBashView:</strong> ferramenta histórica para renderizar scripts (Bash, Python, Ruby, Perl, PHP) em uma janela web com HTML, CSS e JavaScript.</li>
+            <li><strong>QML / C++:</strong> temas, applets e componentes do Plasma, além de bibliotecas com integração Qt.</li>
+            <li><strong>C:</strong> bibliotecas de sistema, drivers e patches de kernel, como no kernel <code>linux-big</code>.</li>
+            <li><strong>JavaScript / GJS / TypeScript:</strong> extensões do GNOME Shell e do Cinnamon, como Big Shot e Big Clipboard, além de webapps e telas do BigBashView.</li>
+            <li><strong>Rust no Pamac:</strong> o <code>pamac 12.5</code> combina backend em Rust/Cargo com GTK4 e Libadwaita, usando <code>rustup</code>, <code>cargo-auditable</code>, pacman, libarchive, zstd e polkit no build.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Por onde começar</p>
+        <h2>Do tutorial ao primeiro PR.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">1</div>
+          <h3>Aprenda GTK4</h3>
+          <p>Estude GTK4, Libadwaita e a integração com Python (PyGObject) ou Rust (gtk4-rs). É a base visual de quase todo app novo.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">2</div>
+          <h3>Rode os apps</h3>
+          <p>Instale o BigLinux (ou Manjaro/Arch), abra o app que te interessa e leia o README e o código no GitHub.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">3</div>
+          <h3>Comece pequeno</h3>
+          <p>Corrija um texto, uma tradução, um bug de interface ou uma validação. Abra o PR explicando o que mudou e como testar.</p>
+        </article>
+      </div>
+      <p class="actions">
+        <a class="button" href="{{ url('/contribuir') }}">Ver como contribuir</a>
+        <a class="button ghost" href="{{ url('/pessoas') }}">Conhecer o time</a>
+      </p>
+    </div>
+  </section>
+{% endblock %}

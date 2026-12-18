@@ -1,0 +1,15 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Erro 404</p>
+      <h1>Essa página deu tela azul.</h1>
+      <p class="lead">O caminho não existe nesta wiki. Respira, toma uma água e volta para o início.</p>
+      <p class="actions">
+        <a class="button" href="{{ url('/') }}">Voltar ao início</a>
+        <a class="button ghost" href="{{ url('/apps') }}">Ver os apps</a>
+      </p>
+    </div>
+  </section>
+{% endblock %}

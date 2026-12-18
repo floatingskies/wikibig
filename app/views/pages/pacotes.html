@@ -1,0 +1,272 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Pacman e Pamac</p>
+      <p class="eyebrow">Pacotes, comandos e o novo Pamac</p>
+      <h1>Pacman na veia. Pamac com botão.</h1>
+      <p class="lead">
+        No BigLinux, <strong>pacman</strong> é o gerente de pacotes raiz do Arch
+        e <strong>Pamac</strong> é a porta de entrada gráfica e amigável. Em 2026
+        o Pamac ganhou uma nova geração feita pelo próprio BigLinux, e o antigo
+        <strong>Big Store</strong> virou pacote de transição. Esta página explica
+        quem faz o quê, com comandos para iniciantes e veteranos.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Quem é quem</p>
+        <h2>Quatro ferramentas que trabalham juntas.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⌨️</div>
+          <h3>pacman</h3>
+          <p>Ferramenta de linha de comando do Arch. Instala, atualiza e remove pacotes dos repositórios oficiais e do BigLinux. É a base de tudo e não mexe em AUR, Flatpak ou Snap.</p>
+          <div class="chip-row"><span class="tag">linha de comando</span><span class="tag">repositórios</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🛍️</div>
+          <h3>Pamac 12.5 (novo)</h3>
+          <p>Gerenciador completo: interface GTK4/Libadwaita, CLI, serviço de sessão e broker privilegiado. Acessa repositórios nativos, AUR, Flatpak, Snap e AppImage por plugins.</p>
+          <div class="chip-row"><span class="tag green">GTK4</span><span class="tag green">Rust/Cargo no build</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧩</div>
+          <h3>pamac-installer</h3>
+          <p>Comando usado pelos apps do BigLinux (como o Big Driver Manager) para abrir uma transação no Pamac. O Pamac mostra o que será feito, pergunta o que precisa e autentica via PolicyKit.</p>
+          <div class="chip-row"><span class="tag yellow">integração</span><span class="tag yellow">polkit</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>biglinux-extra</h3>
+          <p>Repositório do BigLinux que empacota programas do AUR e de terceiros. Serve para instalar com pacman/Pamac sem compilar na mão, mantendo o padrão de assinatura do projeto.</p>
+          <div class="chip-row"><span class="tag">AUR empacotado</span><span class="tag">terceiros</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="callout green">
+        <strong>O novo Pamac, refeito pelo BigBruno.</strong> O BigLinux mantém a
+        própria geração do Pamac, liderada por <strong>Bruno Gonçalves
+        (BigBruno)</strong>. No repositório <code>biglinux-priority</code>, o
+        pacote <code>pamac</code> está na versão <strong>12.5.0-4</strong>
+        (publicada em 16/12/2026), com <code>pamac-cli</code>, <code>pamac-gtk</code>,
+        plugins e o <code>pamac-installer</code>.
+      </div>
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">O que mudou</p>
+          <h2>Uma nova geração, não só um retoque.</h2>
+          <ul class="source-list">
+            <li><strong>Frontend GTK4 + Libadwaita</strong> no pacote <code>pamac-gtk</code>, substituindo o antigo <code>pamac-gtk3</code>.</li>
+            <li><strong>pamac-cli</strong> descrito como “command line, session service and privileged broker” — ou seja, além do terminal, ele concentra o serviço de sessão e a ponte de privilégios.</li>
+            <li><strong>libpamac virou pacote de transição</strong>: tudo foi para o <code>pamac-cli</code>. Quem tinha dependência antiga continua funcionando.</li>
+            <li><strong>O pacote usa Rust/Cargo no build</strong>, além de GTK4, Libadwaita, polkit, pacman, libarchive e zstd.</li>
+            <li><strong>Substitui o pamac-next</strong> e o antigo <strong>Big Store</strong>: o pacote <code>big-store</code> agora é de transição e informa que o Pamac o substitui, oferecendo a remoção.</li>
+            <li><strong>Plugins modulares:</strong> AUR, Flatpak, Snap, AppImage, Distrobox, pacotes de fabricante, integração com GNOME, search provider e ícone de bandeja do Plasma.</li>
+            <li><strong>Integração com o sistema:</strong> <code>pamac-updates-menu</code> adiciona a opção de atualizar no menu do sistema; o <code>pamac-boot-checks</code> verifica pendências no boot; o <code>pamac-installer</code> é usado por apps Big.</li>
+          </ul>
+          <p class="note">O Manjaro também lançou o Pamac 12.0.0 em dezembro de 2026, e o mantenedor guinux apresentou o Piko (gerenciador em Rust). O BigLinux segue com a sua build 12.5.0 e o seu próprio fluxo de integração.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Pacotes do novo Pamac</p>
+          <h2>O que existe no repositório.</h2>
+          <table>
+            <thead><tr><th>Pacote</th><th>Função</th></tr></thead>
+            <tbody>
+              <tr><td><code>pamac</code></td><td>Metapacote: frontends de desktop e terminal.</td></tr>
+              <tr><td><code>pamac-cli</code></td><td>Linha de comando, serviço de sessão e broker privilegiado.</td></tr>
+              <tr><td><code>pamac-gtk</code></td><td>Interface GTK4 + Libadwaita; substitui o pamac-gtk3.</td></tr>
+              <tr><td><code>pamac-aur-plugin</code></td><td>Acesso ao Arch User Repository.</td></tr>
+              <tr><td><code>libpamac-flatpak-plugin</code></td><td>Flatpak.</td></tr>
+              <tr><td><code>libpamac-snap-plugin</code></td><td>Snap (opcional).</td></tr>
+              <tr><td><code>pamac-appimage-plugin</code></td><td>AppImage.</td></tr>
+              <tr><td><code>pamac-distrobox-plugin</code></td><td>Pacotes dentro de contêineres Distrobox.</td></tr>
+              <tr><td><code>pamac-gnome-integration</code></td><td>Busca pelo GNOME Shell e integração com GNOME Software.</td></tr>
+              <tr><td><code>pamac-tray-icon-plasma</code></td><td>Ícone de bandeja e avisos de atualização no Plasma.</td></tr>
+              <tr><td><code>pamac-updates-menu</code></td><td>Atalho de atualização no menu do sistema.</td></tr>
+              <tr><td><code>libpamac</code></td><td>Transição: o conteúdo foi todo para o pamac-cli.</td></tr>
+              <tr><td><code>big-store</code></td><td>Transição: o Pamac substitui o antigo Big Store.</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Metadados conferidos em <a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> em 18/12/2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Pacman na prática</p>
+        <h2>O terminal que resolve.</h2>
+        <p class="lead">
+          Todos os comandos abaixo usam <code>sudo</code> quando precisam de root.
+          Releia antes de colar: pacman não pergunta duas vezes.
+        </p>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Comando</th><th>O que faz</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>sudo pacman -Syu</code></td><td>Sincroniza a lista de pacotes e atualiza o sistema inteiro. <strong>Use sempre este comando para atualizar.</strong></td></tr>
+            <tr><td><code>sudo pacman -S pacote</code></td><td>Instala um pacote dos repositórios.</td></tr>
+            <tr><td><code>sudo pacman -S --needed pacote</code></td><td>Instala só se ainda não estiver instalado.</td></tr>
+            <tr><td><code>sudo pacman -R pacote</code></td><td>Remove o pacote e mantém dependências e configurações.</td></tr>
+            <tr><td><code>sudo pacman -Rs pacote</code></td><td>Remove o pacote e as dependências não usadas por outros programas.</td></tr>
+            <tr><td><code>sudo pacman -Rns pacote</code></td><td>Remove pacote, dependências não usadas e arquivos de configuração.</td></tr>
+            <tr><td><code>pacman -Ss termo</code></td><td>Busca um pacote pelo nome e pela descrição.</td></tr>
+            <tr><td><code>pacman -Si pacote</code></td><td>Mostra informações do pacote nos repositórios.</td></tr>
+            <tr><td><code>pacman -Qi pacote</code></td><td>Mostra informações do pacote instalado.</td></tr>
+            <tr><td><code>pacman -Q</code></td><td>Lista tudo o que está instalado.</td></tr>
+            <tr><td><code>pacman -Qo arquivo</code></td><td>Descobre de qual pacote é um arquivo.</td></tr>
+            <tr><td><code>pacman -Qdtq</code></td><td>Lista pacotes órfãos (dependências sem dono).</td></tr>
+            <tr><td><code>sudo pacman -Sc</code></td><td>Limpa pacotes antigos do cache; <code>-Scc</code> limpa tudo.</td></tr>
+            <tr><td><code>sudo pacman -U arquivo.pkg.tar.zst</code></td><td>Instala um pacote local, como um downgrade salvo no cache.</td></tr>
+            <tr><td><code>sudo pacman -Syyyy</code></td><td>Força o download das bases dos repositórios quando os arquivos locais estão corrompidos.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>Nunca faça atualização parcial.</strong> Rodar
+        <code>sudo pacman -Sy pacote</code> mistura bibliotecas novas com
+        bibliotecas antigas e é a causa número um de sistema quebrado no Arch.
+        Se precisar sincronizar e instalar, faça <code>sudo pacman -Syu</code>
+        primeiro (ou <code>sudo pacman -Syu pacote</code>).
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Pamac na prática</p>
+          <h2>Linha de comando do novo Pamac.</h2>
+          <pre class="code-block"><code># buscar
+pamac search firefox
+
+# instalar e remover
+pamac install firefox
+pamac remove firefox
+
+# atualizar tudo
+pamac update
+
+# listar pacotes instalados
+pamac list --installed
+
+# limpar cache de pacotes
+pamac clean
+
+# abrir o instalador integrado (usado por apps Big)
+pamac-installer PACOTE
+pamac-installer PACOTE --remove OUTRO</code></pre>
+          <p class="note">Os comandos e opções podem variar entre versões. Rode <code>pamac --help</code> para ver a lista exata da sua instalação. Na interface gráfica, procure “Atualizações de programas” no menu ou use o atalho de atualização do sistema.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Integração</p>
+          <h2>Como os apps do Big usam o Pamac.</h2>
+          <p>
+            O <strong>Big Driver Manager</strong> não chama pacman direto. Toda
+            instalação de driver, kernel ou variante Mesa abre uma transação via
+            <code>pamac-installer</code>. O Pamac revisa, mostra o que vai baixar,
+            pede confirmação e autentica pelo próprio serviço (PolicyKit). Se você
+            cancelar, o app entende como cancelado e não como sucesso.
+          </p>
+          <p>
+            O <strong>Big Store</strong>, que era uma interface em BigBashView para
+            facilitar a instalação de programas, foi aposentado: o pacote
+            <code>big-store</code> de dezembro de 2026 existe só como transição,
+            informando que o Pamac o substitui e oferecendo removê-lo.
+          </p>
+          <div class="callout green">
+            <strong>Resumindo:</strong> para o usuário novo, o Pamac gráfico
+            resolve. Para scripts e apps Big, <code>pamac-installer</code> e
+            <code>pamac</code> mantêm a segurança de transações e privilégios.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Além dos repositórios</p>
+        <h2>Outros formatos de programa.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card"><div class="card-icon" aria-hidden="true">🟦</div><h3>Flatpak</h3><p>Pacotes isolados do sistema, com atualização própria. Instale pelo Pamac com o plugin Flatpak ou por <code>flatpak install flathub app</code> e atualize com <code>flatpak update</code>.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🧳</div><h3>AppImage</h3><p>Arquivo único que roda em qualquer distro. Baixe, dê permissão de execução (<code>chmod +x app.AppImage</code>) e rode. O Pamac tem plugin para gerenciar AppImages.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🏗️</div><h3>AUR</h3><p>Receitas da comunidade do Arch. Ative o plugin AUR no Pamac ou use <code>yay</code>/<code>paru</code>. Sem suporte oficial: confira o PKGBUILD antes de instalar.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🐍</div><h3>Snap</h3><p>Disponível pelo plugin opcional <code>libpamac-snap-plugin</code>. Não é o formato padrão do BigLinux, mas pode ser útil para algum programa específico.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">📦</div><h3>.deb e .rpm</h3><p>Programas nacionais muitas vezes só têm .deb. O BigLinux converte com <code>big-pkg-installer</code> / debtap-mod. Funciona bem na maioria dos casos, mas nem todo programa convertido é suportado.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🧱</div><h3>Distrobox</h3><p>Pelo plugin Distrobox do Pamac, você instala pacotes de outras distros (Debian, Ubuntu, Fedora) dentro de contêineres, sem sujar o sistema principal.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Deu ruim?</p>
+          <h2>Problemas comuns e saídas.</h2>
+          <ul class="source-list">
+            <li><strong>“database is locked”:</strong> outro pamac/pacman está rodando. Feche gerenciadores, aguarde e verifique <code>/var/lib/pacman/db.lck</code>. O BigLinux tem o <code>auto-unlock-pacman</code> para travas antigas.</li>
+            <li><strong>Chave inválida ou assinatura desconhecida:</strong> rode <code>sudo pacman-key --populate biglinux</code> e <code>sudo pacman-key --refresh-keys</code>.</li>
+            <li><strong>Mirror lento ou erro 404:</strong> confira os arquivos em <code>/etc/pacman.d/biglinux-*-mirrorlist</code> e rode <code>sudo pacman -Syyu</code>.</li>
+            <li><strong>Atualização interrompida:</strong> rode <code>sudo pacman -Syu</code> de novo e siga os avisos. Se o sistema não bootar, use o Live USB e o <a href="{{ url('/apps/biglinux-grub-restore') }}">GRUB Restore</a> ou um snapshot BTRFS.</li>
+            <li><strong>Disco cheio:</strong> <code>pamac clean</code>, <code>sudo pacman -Sc</code> e <code>sudo journalctl --vacuum-time=7d</code>.</li>
+            <li><strong>Programa quebrou após atualizar:</strong> veja se há versão antiga em <code>/var/cache/pacman/pkg/</code> e reinstale com <code>sudo pacman -U</code>. Anote o que mudou e peça ajuda no fórum.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Antes de atualizar</p>
+          <h2>Checklist de 1 minuto.</h2>
+          <ol class="source-list">
+            <li>Faça um snapshot no Timeshift ou confira se o snapshot automático está ativo.</li>
+            <li>Leia os avisos de atualização no fórum/Telegram quando for uma atualização grande.</li>
+            <li>Feche jogos e programas pesados.</li>
+            <li>Rode <code>sudo pacman -Syu</code> (ou o Pamac) e não interrompa.</li>
+            <li>Reinicie se o kernel, systemd, driver de vídeo ou Mesa forem atualizados.</li>
+            <li>Se algo falhar, volte ao snapshot antes de tentar conserto aleatório.</li>
+          </ol>
+          <p class="actions">
+            <a class="button" href="{{ url('/repositorios') }}">Ver repositórios</a>
+            <a class="button ghost" href="{{ url('/guia') }}">Voltar ao guia</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <p class="eyebrow">Fontes</p>
+        <h2>Onde conferir tudo isso.</h2>
+        <ul class="source-list">
+          <li><a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> — metadados de <code>pamac 12.5.0-4</code>, <code>pamac-cli</code>, <code>pamac-gtk</code> e do pacote de transição <code>big-store</code>.</li>
+          <li><a href="https://github.com/biglinux/biglinux-driver-manager/blob/main/big-driver-manager-cli/README.md">Big Driver Manager — README do CLI</a> — explica o uso de <code>pamac-installer</code> e PolicyKit.</li>
+          <li><a href="https://github.com/biglinux/pamac-updates-menu">biglinux/pamac-updates-menu</a> — opção de atualização no menu do sistema.</li>
+          <li><a href="https://github.com/biglinux/big-store">biglinux/big-store</a> — o Big Store antigo em BigBashView.</li>
+          <li><a href="https://forum.manjaro.org/t/stable-update-2026-12-17-gnome-51-2-plasma-6-8-4-cosmic-1-12-0/191968">Manjaro 27.1 Caldonia</a> — Pamac 12.0.0 e Piko no upstream.</li>
+          <li><a href="https://forum.biglinux.com.br/d/4858-comandos-b%C3%A1sicos-do-big-linux-e-derivados-arch-">Fórum BigLinux — comandos básicos</a></li>
+          <li><a href="https://github.com/biglinux/biglinux-keyring">biglinux-keyring</a> — chaves e configuração dos repositórios.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+{% endblock %}

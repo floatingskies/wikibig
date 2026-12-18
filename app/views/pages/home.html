@@ -1,0 +1,406 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+                  <span class="hero-badge"><img class="badge-logo" src="{{ url('/assets/biglinux-logo.svg') }}" alt="" width="20" height="20"> Wiki independente · <span class="br-flag" aria-hidden="true"></span> Brasil, desde 2004</span>
+        <h1>O Linux brasileiro que <span class="gradient-text">se vira sozinho.</span></h1>
+        <p class="lead">
+          O BigLinux nasceu em 2004 como uma modificação do Kurumin e virou um
+          desktop completo baseado em Manjaro/Arch, com KDE Plasma, repositórios
+          próprios e centenas de ferramentas feitas na comunidade. Esta wiki
+          organiza a história, os apps, o código e o jeito de entrar no time.
+        </p>
+        <div class="actions">
+          <a class="button" href="{{ url('/guia') }}">Começar pelo guia</a>
+          <a class="button ghost" href="{{ url('/apps') }}">Explorar os 30 apps</a>
+        </div>
+        <div class="stats" aria-label="Números do BigLinux">
+          <div class="stat">
+            <strong>2004</strong>
+            <span>ano de estreia</span>
+          </div>
+          <div class="stat">
+            <strong>238</strong>
+            <span>ferramentas exclusivas</span>
+          </div>
+          <div class="stat">
+            <strong>16+</strong>
+            <span>voluntários ativos</span>
+          </div>
+          <div class="stat">
+            <strong>32</strong>
+            <span>idiomas no sistema</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb green"></div>
+        <div class="orb blue"></div>
+        <div class="scene">
+          <div class="hero-window">
+            <div class="window-bar">
+              <img class="win-logo" src="{{ url('/assets/biglinux-logo.svg') }}" alt="" width="20" height="20">
+              <span class="win-title">BigLinux · Central de Controle</span>
+              <span class="win-controls" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="window-body">
+              <div class="win-row">
+                <span class="win-chip green">base Manjaro/Arch</span>
+                <span class="win-chip">KDE Plasma 6</span>
+                <span class="win-chip yellow">BTRFS + ZSTD</span>
+              </div>
+              <div class="win-screen">
+                <strong>BigLinux · seu computador, suas regras</strong>
+                <span class="win-line accent"></span>
+                <span class="win-line mid"></span>
+                <span class="win-line short"></span>
+                <div class="win-row">
+                  <span class="win-chip">Central de Controle</span>
+                  <span class="win-chip">Pamac 12.5</span>
+                  <span class="win-chip">Driver Manager</span>
+                </div>
+              </div>
+              <div class="win-footer">
+                <span>rolling release</span>
+                <span>100% software livre</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="float-chip one">🇧🇷 feito no Brasil</span>
+        <span class="float-chip two">100% software livre</span>
+        <span class="float-chip three">238 ferramentas</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Comece por aqui</p>
+        <h2>Novo no BigLinux? Avançado? Tem caminho para os dois.</h2>
+        <p class="lead">
+          Três trilhas curtas para não se perder: uma para quem acabou de
+          instalar, uma para quem quer dominar a base Arch/Manjaro e outra só
+          com os comandos que resolvem o dia a dia.
+        </p>
+      </div>
+      <div class="card-grid">
+        <a class="card tilt" data-tilt href="{{ url('/guia') }}">
+          <div class="card-icon" aria-hidden="true">🚀</div>
+          <h3>Iniciante</h3>
+          <p>Primeiro login, Central de Controle, Pamac, drivers, atualizações, snapshots e o que não fazer. Passo a passo sem pressa.</p>
+          <span class="card-arrow">Abrir o guia →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/arch-manjaro') }}">
+          <div class="card-icon" aria-hidden="true">🧗</div>
+          <h3>Avançado</h3>
+          <p>Rolling release, ordem dos repositórios, kernels, BTRFS+ZSTD, mhwd e como Arch, Manjaro e BigLinux se encaixam.</p>
+          <span class="card-arrow">Entender a base →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/pacman-pamac') }}">
+          <div class="card-icon" aria-hidden="true">⌨️</div>
+          <h3>Comandos</h3>
+          <p>Pacman, Pamac 12.5, AUR, Flatpak, snapshots e diagnóstico: os comandos essenciais em tabelas pesquisáveis.</p>
+          <span class="card-arrow">Ver os comandos →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Mapa da wiki</p>
+        <h2>Tudo do BigLinux em um lugar só.</h2>
+        <p class="lead">
+          Sem enrolação e sem propaganda: cada página junta o que interessa para
+          quem usa, quem administra e quem quer colocar a mão no código.
+        </p>
+      </div>
+      <div class="card-grid">
+        <a class="card tilt" data-tilt href="{{ url('/historia') }}">
+          <div class="card-icon" aria-hidden="true">🕰️</div>
+          <h3>História</h3>
+          <p>De Kurumin em 2004 ao desktop 3D, Deepin, BTRFS e a base Manjaro/Arch.</p>
+          <span class="card-arrow">Ler a linha do tempo →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/recursos') }}">
+          <div class="card-icon" aria-hidden="true">✨</div>
+          <h3>Recursos</h3>
+          <p>Central de Controle, Pamac 12.5, snapshots, drivers, IA local, temas e mais.</p>
+          <span class="card-arrow">Ver o que vem pronto →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/apps') }}">
+          <div class="card-icon" aria-hidden="true">🧩</div>
+          <h3>Apps</h3>
+          <p>30 apps explicados um por um: 21 do catálogo oficial e 9 novos do ecossistema.</p>
+          <span class="card-arrow">Abrir o catálogo →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/guia') }}">
+          <div class="card-icon" aria-hidden="true">🚀</div>
+          <h3>Guia</h3>
+          <p>Trilha para iniciantes e avançados, primeiros passos e comandos que resolvem.</p>
+          <span class="card-arrow">Começar por aqui →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/arch-manjaro') }}">
+          <div class="card-icon" aria-hidden="true">🧱</div>
+          <h3>Base Arch/Manjaro</h3>
+          <p>Rolling release, Manjaro 27.1, kernels, mhwd, BTRFS+ZSTD e o que o Big adiciona.</p>
+          <span class="card-arrow">Entender a base →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/pacman-pamac') }}">
+          <div class="card-icon" aria-hidden="true">⌨️</div>
+          <h3>Pacman e Pamac</h3>
+          <p>Comandos do pacman, o Pamac 12.5 refeito por BigBruno em Rust/GTK4, AUR, Flatpak e AppImage.</p>
+          <span class="card-arrow">Ver comandos →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/desktops') }}">
+          <div class="card-icon" aria-hidden="true">🖥️</div>
+          <h3>Desktops</h3>
+          <p>KDE Plasma no BigLinux; XFCE, GNOME e Cinnamon no BigCommunity, com versões e layouts.</p>
+          <span class="card-arrow">Comparar desktops →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/novidades') }}">
+          <div class="card-icon" aria-hidden="true">🆕</div>
+          <h3>Novidades 2025–2026</h3>
+          <p>Taliabu, Pamac 12.5, novos apps, kernels, Manjaro 27.1 e o que mudou de verdade.</p>
+          <span class="card-arrow">Ver o que mudou →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/projetos-antigos') }}">
+          <div class="card-icon" aria-hidden="true">🏺</div>
+          <h3>Projetos antigos</h3>
+          <p>Kurumin, desktop 3D, Kommander, BigBashView, Kaiana, Big Store e o que sobreviveu.</p>
+          <span class="card-arrow">Abrir o museu →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/repositorios') }}">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>Repositórios</h3>
+          <p>priority, testing, stable e extra: onde cada pacote do BigLinux entra.</p>
+          <span class="card-arrow">Entender o pacman →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/pessoas') }}">
+          <div class="card-icon" aria-hidden="true">🧑‍💻</div>
+          <h3>Pessoas</h3>
+          <p>Fundador, desenvolvedores, tradutores, testers e apoiadores do projeto.</p>
+          <span class="card-arrow">Conhecer o time →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/bigcommunity') }}">
+          <div class="card-icon" aria-hidden="true">🦉</div>
+          <h3>BigCommunity</h3>
+          <p>A edição comunitária com XFCE, GNOME e Cinnamon, repositório próprio e voluntários.</p>
+          <span class="card-arrow">Conhecer o BigCommunity →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/contribuir') }}">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>Contribuir</h3>
+          <p>Código, tradução, documentação, testes, suporte, conteúdo ou doação.</p>
+          <span class="card-arrow">Entrar no mutirão →</span>
+        </a>
+        <a class="card tilt" data-tilt href="{{ url('/linguagens') }}">
+          <div class="card-icon" aria-hidden="true">🐍🦀</div>
+          <h3>Linguagens</h3>
+          <p>Python, Rust e GTK4/Libadwaita: o que usar e por que cada um brilha.</p>
+          <span class="card-arrow">Escolher sua stack →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">22 anos em 5 paradas</p>
+        <h2>Uma história que daria um livro. Ou melhor: um big livro.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2004</div>
+          <div class="timeline-card">
+            <h3>Tudo começa no Kurumin</h3>
+            <p>Bruno Gonçalves cria uma modificação do Kurumin para mini CD. Logo o BigLinux ganha CD normal, suíte Office, Java e editor de imagens.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2005</div>
+          <div class="timeline-card">
+            <h3>Desktop 3D e manchetes pelo mundo</h3>
+            <p>A versão 2.0 coloca janelas girando e transparentes na tela e vira notícia em vários países. A 2.1 traz chamadas com webcam no MSN.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2012</div>
+          <div class="timeline-card">
+            <h3>BigBashView e a virada técnica</h3>
+            <p>Com o fim do Kommander, Thomaz dos Reis cria o BigBashView, usado até hoje para renderizar scripts em janelas web.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2021</div>
+          <div class="timeline-card">
+            <h3>Base Manjaro/Arch</h3>
+            <p>O BigLinux abandona o ciclo Ubuntu/Debian e entra no modelo rolling release, com KDE Plasma atualizado e repositórios próprios.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-card">
+            <h3>238 ferramentas, IA e comunidade</h3>
+            <p>O projeto chega aos 22 anos com IA embutida, Pamac 12.5 refeito em Rust/GTK4, Manjaro 27.1, ISOs Taliabu com três desktops e o BigCommunity mantido por voluntários.</p>
+          </div>
+        </div>
+      </div>
+      <p class="actions">
+        <a class="button" href="{{ url('/historia') }}">Ler a história completa</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Apps em destaque</p>
+        <h2>O Big não é só um tema bonito.</h2>
+        <p class="lead">
+          O catálogo tem 21 projetos oficiais e mais 9 novos do ecossistema,
+          30 no total. Estes oito mostram bem o espírito da casa: resolver coisa
+          chata sem abrir o terminal.
+        </p>
+      </div>
+      <div class="card-grid">
+        <a class="card tilt app-card accent-blue" data-tilt href="{{ url('/apps/bigcontrolcenter') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🧰</span>
+            <h3>BigControlCenter</h3>
+          </div>
+          <p>Um lugar só para achar as ferramentas do BigLinux, com busca, categorias e guias para Android e iOS.</p>
+          <div class="app-meta"><span class="tag">Sistema</span><span class="tag green">GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-green" data-tilt href="{{ url('/apps/biglinux-driver-manager') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🔧</span>
+            <h3>Big Driver Manager</h3>
+          </div>
+          <p>Kernels LTS, RT e Xanmod, drivers NVIDIA e variantes Mesa sem decorar comando.</p>
+          <div class="app-meta"><span class="tag">Sistema</span><span class="tag green">Python + GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-yellow" data-tilt href="{{ url('/apps/biglinux-webapps') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🌐</span>
+            <h3>Big WebApps</h3>
+          </div>
+          <p>Transforma qualquer site em app de desktop com janela, ícone e perfil próprios.</p>
+          <div class="app-meta"><span class="tag">Uso diário</span><span class="tag green">GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-pink" data-tilt href="{{ url('/apps/big-video-player') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">📺</span>
+            <h3>Big Video Player</h3>
+          </div>
+          <p>Player em Rust com aceleração por hardware, legendas, IPTV e shaders FSR/Anime4K.</p>
+          <div class="app-meta"><span class="tag">Multimídia</span><span class="tag green">Rust + GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-violet" data-tilt href="{{ url('/apps/biglinux-noise-reduction-pipewire') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🎙️</span>
+            <h3>BigLinux Microphone</h3>
+          </div>
+          <p>Redução de ruído por IA no microfone e, se quiser, no áudio do sistema inteiro.</p>
+          <div class="app-meta"><span class="tag">Comunicação</span><span class="tag green">Rust + PipeWire</span></div>
+        </a>
+        <a class="card tilt app-card accent-cyan" data-tilt href="{{ url('/apps/bigocrpdf') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🔎</span>
+            <h3>BigOCRPDF</h3>
+          </div>
+          <p>OCR em PDFs e imagens digitalizadas, com mais de 130 idiomas e editor de páginas.</p>
+          <div class="app-meta"><span class="tag">Uso diário</span><span class="tag green">Python + GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-green" data-tilt href="{{ url('/apps/big-remote-play') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">🎮</span>
+            <h3>Big Remote Play</h3>
+          </div>
+          <p>Jogue no seu PC de qualquer lugar com Sunshine, Moonlight, Tailscale e controle pelo celular.</p>
+          <div class="app-meta"><span class="tag">Comunicação</span><span class="tag green">Python + GTK4</span></div>
+        </a>
+        <a class="card tilt app-card accent-pink" data-tilt href="{{ url('/apps/big-shot') }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">📸</span>
+            <h3>Big Shot</h3>
+          </div>
+          <p>Captura e gravação de tela com anotações ao vivo, OCR, webcam e codificação por GPU.</p>
+          <div class="app-meta"><span class="tag">Criação</span><span class="tag green">GJS + GStreamer</span></div>
+        </a>
+      </div>
+      <p class="actions">
+        <a class="button" href="{{ url('/apps') }}">Ver todos os apps</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Para desenvolvedores</p>
+          <h2>Python, Rust e GTK4.</h2>
+          <p class="lead">
+            A organização do BigLinux no GitHub tem Python, Shell e Rust no topo.
+            Nos apps modernos, a receita é quase sempre a mesma: interface
+            GTK4/Libadwaita e lógica em Python ou Rust, conversando com pacman,
+            systemd, PipeWire, D-Bus e polkit.
+          </p>
+          <div class="chip-row">
+            <span class="tag green">Python</span>
+            <span class="tag">Rust</span>
+            <span class="tag yellow">GTK4 + Libadwaita</span>
+            <span class="tag">Shell</span>
+            <span class="tag">BigBashView</span>
+          </div>
+          <p class="actions">
+            <a class="button" href="{{ url('/linguagens') }}">Ver o guia de linguagens</a>
+            <a class="button ghost" href="{{ url('/contribuir') }}">Como contribuir</a>
+          </p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Feito em comunidade</p>
+          <h2>Orgulho de ser Big.</h2>
+          <p class="lead">
+            Fórum, Telegram, GitHub e BigCommunity: o projeto cresce quando gente
+            comum testa, traduz, documenta, desenha, programa e ajuda quem está
+            começando.
+          </p>
+          <div class="callout green">
+            <strong>“Em busca do sistema perfeito.”</strong> É lema antigo e
+            continua valendo: o BigLinux não é um produto fechado, é um mutirão
+            de 22 anos.
+          </div>
+          <p class="actions">
+            <a class="button green" href="{{ url('/pessoas') }}">Conhecer quem faz</a>
+            <a class="button ghost" href="{{ url('/bigcommunity') }}">Ver o BigCommunity</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow">Bora?</p>
+          <h2>Você não precisa ser dev sênior para ajudar.</h2>
+          <p>Traduzir uma tela, testar uma ISO, responder no fórum ou corrigir um bug: tudo conta. O BigLinux é feito de gente que resolveu participar.</p>
+        </div>
+        <div class="actions">
+          <a class="button" href="{{ url('/contribuir') }}">Quero contribuir</a>
+          <a class="button ghost" href="{{ url('/fontes') }}">Ver fontes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,193 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Desktops</p>
+      <p class="eyebrow">Plasma no comando, BigCommunity com escolhas</p>
+      <h1>KDE Plasma é a casa. XFCE, GNOME e Cinnamon são as outras salas.</h1>
+      <p class="lead">
+        O BigLinux oficial trabalha com <strong>KDE Plasma</strong> fortemente
+        personalizado. Quem quer outro ambiente usa o <strong>BigCommunity</strong>,
+        que mantém edições com <strong>XFCE</strong>, <strong>GNOME</strong> e
+        <strong>Cinnamon</strong> sobre a mesma base. A escolha muda mais a
+        sensação do que o funcionamento: os apps do Big continuam em todas.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🌀</div>
+          <h3>KDE Plasma</h3>
+          <p>O padrão do BigLinux. Plasma 6.8.x, Wayland, efeitos, widgets, KWin, Dolphin e os apps do KDE. É o mais personalizável e o que recebe os layouts e temas do Big.</p>
+          <div class="chip-row"><span class="tag">BigLinux</span><span class="tag green">Wayland</span><span class="tag green">mais completo</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">⚡</div>
+          <h3>XFCE</h3>
+          <p>Edição do BigCommunity. XFCE 4.20 em X11, leve e direto. Thunar com melhorias próprias, painel clássico, Celluloid como player de vídeo e baixo consumo de memória.</p>
+          <div class="chip-row"><span class="tag">BigCommunity</span><span class="tag yellow">leve</span><span class="tag yellow">X11</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🪟</div>
+          <h3>GNOME</h3>
+          <p>Edição do BigCommunity. GNOME 51.x, visual limpo, gestos e extensões. Ganhou Big Gnome Center, Big Shot, AshyWall, Big Clipboard e Nautilus com terminal embutido.</p>
+          <div class="chip-row"><span class="tag">BigCommunity</span><span class="tag">moderno</span><span class="tag">extensões</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🌿</div>
+          <h3>Cinnamon</h3>
+          <p>Edição do BigCommunity. Cinnamon 6.8, estilo tradicional com menu, painel e área de trabalho familiar para quem vem do Windows ou do Linux Mint.</p>
+          <div class="chip-row"><span class="tag">BigCommunity</span><span class="tag green">familiar</span><span class="tag green">estável</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Comparativo</p>
+        <h2>Qual combina com você?</h2>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Edição</th><th>Ambiente / versão de referência</th><th>Foco</th><th>Melhor para</th><th>Onde é mantida</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>BigLinux</strong></td><td>KDE Plasma 6.8.x (6.8.4 na base Manjaro 27.1)</td><td>Personalização máxima, efeitos, layouts, apps KDE</td><td>Uso diário, jogos, quem gosta de mexer</td><td>Time BigLinux</td></tr>
+            <tr><td><strong>BigCommunity XFCE</strong></td><td>XFCE 4.20, X11</td><td>Leveza e simplicidade</td><td>PCs antigos ou modestos, servidores com interface</td><td>BigCommunity</td></tr>
+            <tr><td><strong>BigCommunity GNOME</strong></td><td>GNOME 51.x</td><td>Visual limpo, gestos, produtividade, extensões</td><td>Notebooks, telas sensíveis ao toque, quem gosta de GNOME</td><td>BigCommunity</td></tr>
+            <tr><td><strong>BigCommunity Cinnamon</strong></td><td>Cinnamon 6.8</td><td>Tradicional, familiar, estável</td><td>Quem vem do Windows/Mint e quer conforto</td><td>BigCommunity</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Versões conforme a base Manjaro 27.1 “Caldonia” (17/12/2026). As ISOs do BigCommunity Taliabu (agosto/2026) e Powerful Cinnamon (setembro/2026) usam o kernel 6.18.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">O toque Big no Plasma</p>
+          <h2>O que o BigLinux muda no KDE.</h2>
+          <ul class="source-list">
+            <li><strong>Seis layouts prontos:</strong> CLASSIC, NEW, MODERN, K-UNITY, NEXT-G e DESK-X, com dock, painel, efeitos e transições.</li>
+            <li><strong>BigLinux Theme Manager:</strong> variantes claras/escuras, sincronização de Plasma, GTK e Qt e pré-visualização antes de aplicar.</li>
+            <li><strong>BigControlCenter:</strong> central pesquisável com ferramentas do Big e configuradores do KDE.</li>
+            <li><strong>Ajustes visuais:</strong> tema azul, ícones próprios, Kvantum para combinar Qt e GTK, fontes e papéis de parede.</li>
+            <li><strong>BigLinux Welcome:</strong> primeiro login com escolha de navegador, KDE Connect por QR code, drivers e tour.</li>
+            <li><strong>Apps KDE:</strong> Dolphin, Kate, Spectacle, KWin, KRunner e widgets, mais os apps do Big instalados por padrão.</li>
+            <li><strong>Wayland:</strong> o Plasma 6.8 está aposentando as sessões X11 no Manjaro; no BigLinux, Wayland é o caminho principal.</li>
+            <li><strong>Produtividade:</strong> área de trabalho virtual, atividades, atalhos, efeitos 3D leves do KWin e suporte a HDR/VRR.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">BigCommunity</p>
+          <h2>O que cada edição comunitária tem de especial.</h2>
+          <ul class="source-list">
+            <li><strong>XFCE:</strong> Thunar com melhorias visuais e novas abas, app próprio de data/hora criado por Elton Fabrício, Celluloid no lugar do VLC, fonte padrão maior e X11.</li>
+            <li><strong>GNOME:</strong> extensões AppIndicator, Blur My Shell, GSConnect e Copyous/Big Clipboard; Big Shot para captura e gravação com OCR; AshyWall para papéis de parede; Nautilus 50.2 com terminal embutido; Big Gnome Center com seis layouts.</li>
+            <li><strong>Cinnamon:</strong> Big Shot com gravação e anotações, NumLock ativo no login, ajustes de dconf e foco em estabilidade sem reiniciar o Cinnamon por uso de RAM.</li>
+            <li><strong>Em comum:</strong> Ashyterm como terminal padrão, BigOCRPDF, Big Video Converter, BigRecorder, BigOCRPDF com Markdown, Plymouth novo, Fastfetch traduzido e os repositórios próprios do BigCommunity.</li>
+          </ul>
+          <p class="actions">
+            <a class="button" href="{{ url('/bigcommunity') }}">Conhecer o BigCommunity</a>
+            <a class="button ghost" href="{{ url('/novidades') }}">Ver novidades 2025–2026</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Decida rápido</p>
+          <h2>Se você…</h2>
+          <ul class="source-list">
+            <li><strong>quer o sistema completo do BigLinux:</strong> fique no KDE Plasma. É o foco do projeto e recebe os layouts e temas primeiro.</li>
+            <li><strong>tem um PC antigo ou pouca RAM:</strong> vá de BigCommunity XFCE.</li>
+            <li><strong>gosta de visual moderno, gestos e notebook:</strong> BigCommunity GNOME.</li>
+            <li><strong>quer algo parecido com o Windows/Mint:</strong> BigCommunity Cinnamon.</li>
+            <li><strong>joga e usa GPU dedicada:</strong> KDE Plasma é a aposta mais segura; confira drivers no Big Driver Manager.</li>
+            <li><strong>quer montar seu próprio ambiente:</strong> instale KDE Plasma e remova/adicione o que quiser, ou use o BigCommunity como base.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Wayland ou X11?</p>
+          <h2>O que muda na prática.</h2>
+          <p>
+            <strong>Wayland</strong> é o protocolo gráfico moderno: melhor
+            escalonamento em telas HiDPI, gestos e segurança, e é o padrão no
+            Plasma 6.8 e no GNOME. Aplicativos antigos podem ter problemas com
+            captura de tela, compartilhamento e alguns recursos de acessibilidade.
+          </p>
+          <p>
+            <strong>X11</strong> é o protocolo antigo, ainda usado pelo XFCE 4.20
+            e disponível como sessão em alguns ambientes. Serve de saída quando
+            algum app teimoso não funciona no Wayland. No Plasma 6.8, as sessões
+            X11 estão sendo aposentadas no Manjaro.
+          </p>
+          <pre class="code-block"><code># qual desktop está rodando?
+echo $XDG_CURRENT_DESKTOP
+
+# versões dos ambientes
+plasmashell --version
+gnome-shell --version
+cinnamon --version
+xfce4-session --version</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <p class="eyebrow">Museu dos desktops</p>
+        <h2>O que já passou por aqui.</h2>
+        <p class="lead">
+          O BigLinux nem sempre foi só Plasma. Vale conhecer o caminho para
+          entender escolhas atuais.
+        </p>
+        <ul class="source-list">
+          <li><strong>2004–2005 (séries 1.x e 2.x):</strong> base Kurumin/KDE, com versões que ofereciam KDE, GNOME, IceWM e Fluxbox.</li>
+          <li><strong>3.0 e 4.0:</strong> foco maior em estabilidade e no KDE, com Compiz e efeitos 3D no 4.0.</li>
+          <li><strong>2012 (11.10 e 12.04):</strong> KDE com BigBashView no lugar do Kommander.</li>
+          <li><strong>2017 (7.10):</strong> base Deepin com Cinnamon — a única versão sem KDE.</li>
+          <li><strong>2019 (19.04):</strong> volta ao KDE Plasma, também com LXQt disponível, BTRFS + ZSTD e snapshots.</li>
+          <li><strong>2023 em diante:</strong> nasce o BigCommunity para abrigar XFCE, GNOME e Cinnamon; uma edição Minimal foi descontinuada em 2026.</li>
+        </ul>
+        <p class="actions">
+          <a class="button" href="{{ url('/projetos-antigos') }}">Ver projetos antigos</a>
+          <a class="button ghost" href="{{ url('/historia') }}">Ler a história completa</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <p class="eyebrow">Fontes</p>
+        <h2>Onde confirmar.</h2>
+        <ul class="source-list">
+          <li><a href="https://www.biglinux.com.br/pt-br/about">BigLinux — O que é o BigLinux</a></li>
+          <li><a href="https://communitybig.org/">BigCommunity</a> e <a href="https://communitybig.org/download/">página de download</a></li>
+          <li><a href="https://diolinux.com.br/reviews/conheca-4-versoes-do-biglinux.html">Diolinux — Conheça 4 versões do BigLinux mantidas pela comunidade (abr/2025)</a></li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/taliabu-chegou-e-164287785">BigCommunity — Taliabu chegou (jul/2026)</a></li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/novidades-do-e-171358067">BigCommunity — Novidades de outubro de 2026</a></li>
+          <li><a href="https://forum.manjaro.org/t/stable-update-2026-12-17-gnome-51-2-plasma-6-8-4-cosmic-1-12-0/191968">Manjaro 27.1 Caldonia</a></li>
+          <li><a href="https://archiveos.org/big/">ArchiveOS — Big Linux</a> (histórico de ambientes das séries antigas)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#071a36">
+  <title>{% block title %}{{ page.title }}{% if page.title != site.title %} · {{ site.title }}{% endif %}{% endblock %}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ url(page.path) }}">
+  <link rel="icon" href="{{ url('/assets/biglinux-logo.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url('/assets/style.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  {% include "partials/nav.html" %}
+  <main id="main" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+  <script src="{{ url('/assets/app.js') }}" defer></script>
+</body>
+</html>

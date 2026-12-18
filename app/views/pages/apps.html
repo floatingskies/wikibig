@@ -1,0 +1,61 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Apps</p>
+      <p class="eyebrow">Catálogo oficial + novatos · {{ collection.count }} projetos</p>
+      <h1>Apps que fazem o Big acontecer.</h1>
+      <p class="lead">
+        São 21 projetos do catálogo oficial do BigLinux e mais 9 apps novos do
+        ecossistema, lançados ou reforçados em 2025–2026 pelo BigLinux e pelo
+        BigCommunity. Cada um tem página própria com o que faz, funcionalidades
+        e detalhes técnicos. O sistema todo fala em 238 ferramentas exclusivas;
+        estes são os apps com página pública.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Filtrar apps por categoria">
+        <button class="filter-btn active" type="button" data-filter="Todos" aria-pressed="true">Todos</button>
+        <button class="filter-btn" type="button" data-filter="Sistema" aria-pressed="false">Sistema</button>
+        <button class="filter-btn" type="button" data-filter="Multimídia" aria-pressed="false">Multimídia</button>
+        <button class="filter-btn" type="button" data-filter="Criação" aria-pressed="false">Criação</button>
+        <button class="filter-btn" type="button" data-filter="Comunicação" aria-pressed="false">Comunicação</button>
+        <button class="filter-btn" type="button" data-filter="Uso diário" aria-pressed="false">Uso diário</button>
+      </div>
+      <div class="search-row">
+        <label class="muted" for="app-search">Buscar</label>
+        <input class="search-input" id="app-search" type="search" placeholder="Buscar por nome, função ou stack…" autocomplete="off">
+        <p class="result-count" id="app-count" aria-live="polite">{{ collection.count }} apps encontrados</p>
+      </div>
+
+      <div class="app-grid" id="app-grid">
+        {% for app in items %}
+        <a class="card tilt app-card accent-{{ app.accent }}" data-tilt data-category="{{ app.category }}" href="{{ url(app.url) }}">
+          <div class="app-top">
+            <span class="app-icon" aria-hidden="true">{{ app.icon }}</span>
+            <h3>{{ app.title }}</h3>
+          </div>
+          <p>{{ app.summary }}</p>
+          <div class="app-meta">
+            <span class="tag">{{ app.category }}</span>
+            <span class="tag green">{{ app.lang }}</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+
+      <div class="callout green">
+        <strong>Entenda as etiquetas:</strong> <em>Na ISO</em> indica app presente
+        em manifesto oficial; <em>Catálogo</em> indica página oficial sem
+        disponibilidade verificada nos manifestos quando a wiki foi montada;
+        <em>Novo 2026</em> e <em>BigCommunity</em> indicam apps recentes do
+        ecossistema, muitos disponíveis nos repositórios próprios do BigCommunity
+        ou em testes.
+      </div>
+    </div>
+  </section>
+{% endblock %}

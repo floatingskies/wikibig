@@ -1,0 +1,103 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / BigCommunity</p>
+      <p class="eyebrow">BigLinux para todos os gostos</p>
+      <h1>BigCommunity: o Big com outras roupas.</h1>
+      <p class="lead">
+        O BigCommunity é a edição comunitária do BigLinux para quem gosta do
+        jeito Big de ser, mas prefere outros ambientes gráficos além do Plasma.
+        A ideia nasceu de uma demanda da comunidade e virou distro usada no dia
+        a dia de muita gente.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🦉</div>
+          <h3>XFCE, GNOME e Cinnamon</h3>
+          <p>Três edições cuidadosamente customizadas para necessidades e gostos diferentes. A base é a mesma: BigLinux, Manjaro 27.1/Arch, pacman e o ecossistema de apps do Big. Na Taliabu (2026) o Cinnamon ganhou edição própria consolidada.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧩</div>
+          <h3>Customização facilitadora</h3>
+          <p>O foco é deixar o cotidiano mais fácil, com ajustes visuais e de sistema na medida certa, sem transformar o desktop em um quebra-cabeça.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>Apps do Big</h3>
+          <p>Os apps que a comunidade já conhece continuam, com destaque para Ashyterm, AshyWall, Ashy Pass, Big Shot, BigRecorder, Big Gnome Center, Big Clipboard, AppImage Creator e Tac Writer, muitos no repositório próprio.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🗄️</div>
+          <h3>Repositório próprio</h3>
+          <p>Além dos repositórios do Big, o BigCommunity mantém <a href="https://repo.communitybig.org/">repo.communitybig.org</a>, com 114 pacotes em dezembro de 2026 (incluindo AshyWall em <code>community-testing</code>), para ampliar o leque de programas das edições XFCE, GNOME e Cinnamon.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">O que mudou nos últimos ciclos</p>
+          <h2>Novidades que saíram do forno comunitário.</h2>
+          <ul class="source-list">
+            <li><strong>Site novo</strong> do BigCommunity estreou em 3 de fevereiro de 2026, junto com a release Whiskered Stable.</li>
+            <li><strong>Taliabu</strong> (19 de julho de 2026): ISOs GNOME, XFCE e Cinnamon com kernel 6.18, novo visual e AppImage Creator, BigRecorder, Big Shot e melhorias no Ashyterm e no BigOCRPDF (Markdown e lote).</li>
+            <li><strong>Powerful Cinnamon</strong> (10 de setembro de 2026): edição Cinnamon consolidada.</li>
+            <li><strong>Família Ashy e novos apps:</strong> AshyWall, Ashy Pass, Big Gnome Center, Big Clipboard, Big Shot, BigRecorder e Tac Writer.</li>
+            <li><strong>Pamac 12.5</strong>, refeito por BigBruno em Rust + GTK4, também chega às edições comunitárias.</li>
+            <li><strong>Ashyterm</strong> virou o terminal padrão em 2025.</li>
+            <li><strong>BigOCRPDF</strong> ganhou uma versão em Python + GTK4.</li>
+            <li><strong>Big Video Converter</strong> entrou nas edições em maio de 2025.</li>
+            <li>Novo gerenciador de webapps feito em Python + GTK.</li>
+            <li>Tela de idiomas do modo Live refeita em Python + GTK4.</li>
+            <li>Kvantum e temas ajustados para deixar apps Qt e GTK mais parecidos.</li>
+            <li>Nautilus com terminal embutido no F4 (na edição GNOME).</li>
+            <li>Calamares corrigido para instalação em modo Legacy.</li>
+          </ul>
+          <p class="actions">
+            <a class="button" href="https://communitybig.org/notas-de-lancamento/">Ler as notas de lançamento</a>
+            <a class="button ghost" href="https://communitybig.org/download/">Baixar o BigCommunity</a>
+          </p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Voluntários do BigCommunity</p>
+          <h2>Comunidade que realiza.</h2>
+          <div class="people-grid">
+            <article class="person"><div class="avatar yellow" aria-hidden="true">TM</div><div><h3>Tales Mendonça</h3><p class="role">Voluntário</p></div></article>
+            <article class="person"><div class="avatar green" aria-hidden="true">BG</div><div><h3>Bruno Gonçalves</h3><p class="role">Voluntário</p></div></article>
+            <article class="person"><div class="avatar blue" aria-hidden="true">LA</div><div><h3>Leonardo Athayde</h3><p class="role">Voluntário</p></div></article>
+            <article class="person"><div class="avatar violet" aria-hidden="true">TB</div><div><h3>Thiago Borges</h3><p class="role">Voluntário</p></div></article>
+            <article class="person"><div class="avatar pink" aria-hidden="true">RR</div><div><h3>Rafael Ruscher</h3><p class="role">Voluntário</p></div></article>
+          </div>
+          <p class="note">Apoiadores: Ozônio e Agro São João. O projeto recebe apoio pelo Patreon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow">Faz parte do ecossistema</p>
+          <h2>BigCommunity é comunidade dentro da comunidade.</h2>
+          <p>Ele não é um fork abandonado: é uma edição comunitária criada por voluntários, com código aberto no GitHub e canais próprios de conversa.</p>
+        </div>
+        <div class="actions">
+          <a class="button" href="{{ url('/contribuir') }}">Como contribuir</a>
+          <a class="button ghost" href="https://github.com/big-comm">GitHub big-comm</a>
+          <a class="button ghost" href="https://t.me/BigLinuxCommunity">Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

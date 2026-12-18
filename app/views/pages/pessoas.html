@@ -1,0 +1,229 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Pessoas</p>
+      <p class="eyebrow">Gente de verdade e muito café</p>
+      <h1>Quem faz o BigLinux de pé.</h1>
+      <p class="lead">
+        O BigLinux é um projeto comunitário, voluntário e sem fins lucrativos.
+        Tem fundador, tem dev, tem tradutor, tem tester, tem designer, tem
+        apoiador e tem gente que só ajuda no fórum. Todo mundo entra no crédito.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Criadores e marcos</p>
+        <h2>Quem puxou o projeto em cada fase.</h2>
+        <p class="lead">
+          A história do BigLinux tem nomes que aparecem desde o começo e outros
+          que entraram em momentos decisivos.
+        </p>
+      </div>
+      <div class="people-grid">
+        <article class="person tilt" data-tilt>
+          <div class="avatar" aria-hidden="true">BG</div>
+          <div>
+            <h3>Bruno Gonçalves</h3>
+            <p class="role">Fundador e Mantenedor</p>
+            <p>Criou o BigLinux em 2004 e segue como mantenedor. Também foi quem fez a programação do discador de provedores de acesso discado do BigLinux 3.0.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar blue" aria-hidden="true">TR</div>
+          <div>
+            <h3>Thomaz dos Reis</h3>
+            <p class="role">Criador do BigBashView</p>
+            <p>Transformou a ideia de renderizar scripts em navegador em uma ferramenta real. O BigBashView entrou em 2012 e é usado até hoje.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar pink" aria-hidden="true">L</div>
+          <div>
+            <h3>Lunimare</h3>
+            <p class="role">Visual e logo do BigLinux</p>
+            <p>Usuário do fórum que ajudou muito no visual do BigLinux 4, criou o logotipo usado até hoje e ajudou em diversas ferramentas.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar yellow" aria-hidden="true">VN</div>
+          <div>
+            <h3>Victor F. R. Neto</h3>
+            <p class="role">Contribuidor antigo</p>
+            <p>Foi o principal cadastrador dos números de provedores de internet discada do Brasil para o discador do BigLinux 3.0.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar violet" aria-hidden="true">RN</div>
+          <div>
+            <h3>Rafael Neri e Paulo Giovanni</h3>
+            <p class="role">União Livre / Kaiana</p>
+            <p>Foram dois dos mais atuantes da época do projeto União Livre, que resultou no Kaiana 14.04 — quase um BigLinux 14.04.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar blue" aria-hidden="true">TS</div>
+          <div>
+            <h3>Tiago J. Silva</h3>
+            <p class="role">BTRFS e ZSTD</p>
+            <p>Ajudou a otimizar o BigLinux para rodar em partições BTRFS com compactação ZSTD na fase que levou ao 19.04.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Voluntários oficiais</p>
+        <h2>O time que aparece no site.</h2>
+        <p class="lead">
+          A página oficial do projeto lista os voluntários ativos em 2026. São
+          16+ pessoas cuidando de código, CI/CD, documentação, design, tradução,
+          testes, suporte e divulgação.
+        </p>
+      </div>
+      <div class="people-grid">
+        <article class="person"><div class="avatar" aria-hidden="true">BG</div><div><h3>Bruno Gonçalves</h3><p class="role">Fundador e Mantenedor</p></div></article>
+        <article class="person"><div class="avatar green" aria-hidden="true">BK</div><div><h3>Barnabé di Kartola</h3><p class="role">CI/CD, Programador e Multimídia</p></div></article>
+        <article class="person"><div class="avatar blue" aria-hidden="true">E</div><div><h3>Elton</h3><p class="role">Python, Shell e BigBashView</p></div></article>
+        <article class="person"><div class="avatar yellow" aria-hidden="true">TM</div><div><h3>Tales A. Mendonça</h3><p class="role">SysAdm</p></div></article>
+        <article class="person"><div class="avatar" aria-hidden="true">RR</div><div><h3>Rafael Ruscher</h3><p class="role">Desenvolvedor e Web</p></div></article>
+        <article class="person"><div class="avatar pink" aria-hidden="true">DA</div><div><h3>Ddarck Angel</h3><p class="role">SEO, Copywriting e Marketing</p></div></article>
+        <article class="person"><div class="avatar violet" aria-hidden="true">CC</div><div><h3>Carlos Cipriano</h3><p class="role">Principal Doador</p></div></article>
+        <article class="person"><div class="avatar blue" aria-hidden="true">IM</div><div><h3>Iarle Mozaga</h3><p class="role">Desenvolvedor e Tester</p></div></article>
+        <article class="person"><div class="avatar yellow" aria-hidden="true">JR</div><div><h3>Prof. Juliano Ramos</h3><p class="role">Editor e Divulgador</p></div></article>
+        <article class="person"><div class="avatar pink" aria-hidden="true">RS</div><div><h3>Rogério de Souza</h3><p class="role">Design e Animação</p></div></article>
+        <article class="person"><div class="avatar green" aria-hidden="true">A</div><div><h3>Athayde</h3><p class="role">Principal Doador</p></div></article>
+        <article class="person"><div class="avatar violet" aria-hidden="true">FS</div><div><h3>Faíska (Spark)</h3><p class="role">Editor e Tester</p></div></article>
+        <article class="person"><div class="avatar blue" aria-hidden="true">PP</div><div><h3>Pe Paulo</h3><p class="role">Abençoou</p></div></article>
+        <article class="person"><div class="avatar" aria-hidden="true">DS</div><div><h3>Danilo Sá</h3><p class="role">Tradutor</p></div></article>
+        <article class="person"><div class="avatar yellow" aria-hidden="true">TB</div><div><h3>Thiago Borges</h3><p class="role">Tester</p></div></article>
+        <article class="person"><div class="avatar pink" aria-hidden="true">LE</div><div><h3>Luska Edivinsky</h3><p class="role">Tester</p></div></article>
+      </div>
+      <p class="note">Lista conforme a página “Sobre” do site oficial em dezembro de 2026. O BigCommunity também tem seu próprio time de voluntários: Tales Mendonça, Bruno Gonçalves, Leonardo Athayde, Thiago Borges e Rafael Ruscher.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Frentes em 2026</p>
+        <h2>Mantenedores e novos contribuidores.</h2>
+        <p class="lead">
+          Além do time oficial, o ecossistema BigLinux + BigCommunity ganhou
+          nomes novos em 2025–2026, muitos à frente de apps inteiros.
+        </p>
+      </div>
+      <div class="people-grid">
+        <article class="person tilt" data-tilt>
+          <div class="avatar" aria-hidden="true">BG</div>
+          <div>
+            <h3>BigBruno (Bruno Gonçalves)</h3>
+            <p class="role">Pamac 12.5 · BigCam · Big Parental Controls · Big Remote Play</p>
+            <p>Além de fundador do BigLinux, refez o Pamac em Rust/Cargo + GTK4/Libadwaita (pamac 12.5.0-4, dezembro de 2026) e assina os pacotes de vários apps do ecossistema.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar blue" aria-hidden="true">EF</div>
+          <div>
+            <h3>Elton Fabrício</h3>
+            <p class="role">App de data e hora</p>
+            <p>Contribuidor do BigLinux no app de configuração de data e hora em Python + GTK4.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar green" aria-hidden="true">NL</div>
+          <div>
+            <h3>narayanls</h3>
+            <p class="role">Tac Writer (87 commits)</p>
+            <p>Principal autor do Tac Writer, assistente de escrita acadêmica em Python + GTK4 da comunidade.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar yellow" aria-hidden="true">LB</div>
+          <div>
+            <h3>leoberbert</h3>
+            <p class="role">Ashyterm (106 commits)</p>
+            <p>Um dos principais contribuidores do Ashyterm, o terminal que virou padrão no BigLinux e no BigCommunity.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar pink" aria-hidden="true">X</div>
+          <div>
+            <h3>xathay</h3>
+            <p class="role">Big Shot (53 commits)</p>
+            <p>Mantenedor do Big Shot, extensão de captura e gravação de tela com anotações ao vivo para GNOME Shell e Cinnamon.</p>
+          </div>
+        </article>
+        <article class="person tilt" data-tilt>
+          <div class="avatar violet" aria-hidden="true">LC</div>
+          <div>
+            <h3>Leonardo da Costa</h3>
+            <p class="role">Arte dos papéis de parede</p>
+            <p>Autor dos wallpapers da ISO Taliabu (2026), tema visual do BigCommunity.</p>
+          </div>
+        </article>
+      </div>
+      <div class="panel">
+        <h3>Contribuidores recentes</h3>
+        <p class="lead">Código, correções e traduções em 2025–2026 nos repositórios do BigLinux e do BigCommunity:</p>
+        <div class="chip-row">
+          <span class="tag green">Gustavoz13</span>
+          <span class="tag">igorgbr</span>
+          <span class="tag yellow">yuri-potatoq</span>
+          <span class="tag">henriquekirchheck</span>
+          <span class="tag">Lucas22776</span>
+          <span class="tag green">drosdeck</span>
+          <span class="tag">talesam</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Como o time funciona</p>
+          <h2>Fórum primeiro, código depois.</h2>
+          <p class="lead">
+            Várias ferramentas do BigLinux nasceram de sugestões de usuários no
+            fórum. O projeto se apresenta como um centro de desenvolvimento de
+            aplicativos para Linux, com a distro como vitrine do que o time
+            construiu.
+          </p>
+          <p>
+            A organização no GitHub (<a href="https://github.com/biglinux">biglinux</a>)
+            tem centenas de repositórios e usa licenças livres. O BigCommunity
+            mantém a organização própria
+            (<a href="https://github.com/big-comm">big-comm</a>) e um time
+            separado, mas integrado ao ecossistema.
+          </p>
+          <p class="actions">
+            <a class="button" href="{{ url('/contribuir') }}">Quero ajudar</a>
+            <a class="button ghost" href="{{ url('/bigcommunity') }}">Ver o BigCommunity</a>
+          </p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Apoiadores</p>
+          <h2>Quem banca o café.</h2>
+          <p>O site oficial agradece a apoiadores como Agro São João, CDN77 e Cloudflare. O BigCommunity recebe apoio via Patreon e tem apoiadores como Ozônio e Agro São João.</p>
+          <div class="chip-row">
+            <span class="tag green">Agro São João</span>
+            <span class="tag">CDN77</span>
+            <span class="tag">Cloudflare</span>
+            <span class="tag yellow">Ozônio</span>
+            <span class="tag">Patreon BigCommunity</span>
+          </div>
+          <p class="note">Doações e apoio financeiro ajudam a manter servidores, CDN, desenvolvimento e divulgação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

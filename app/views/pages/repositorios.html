@@ -1,0 +1,170 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Repositórios</p>
+      <p class="eyebrow">pacman + repositórios próprios</p>
+      <h1>O Big não vive de vento. Vive de pacman.</h1>
+      <p class="lead">
+        O BigLinux usa a base Manjaro/Arch e adiciona quatro repositórios próprios
+        em <code>packages.biglinux.com.br</code>. Eles entram na ordem certa no
+        <code>/etc/pacman.conf</code> para que as versões do BigLinux tenham
+        prioridade sem quebrar os repositórios da base.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Os quatro repositórios</p>
+        <h2>Quem manda em quem.</h2>
+        <p class="lead">
+          O <code>biglinux-mirrorlist</code> traz um arquivo de mirrorlist para cada
+          repositório. O pacman só expande <code>$repo</code> e <code>$arch</code> na
+          URL, então cada um tem seu próprio arquivo em
+          <code>/etc/pacman.d/</code>.
+        </p>
+      </div>
+      <div class="repo-grid">
+        <article class="repo-card tilt" data-tilt>
+          <span class="repo-name">biglinux-priority</span>
+          <span class="repo-count">77 <small>pacotes*</small></span>
+          <p>Vem <strong>antes</strong> dos repositórios do Manjaro. Guarda as compilações do BigLinux de pacotes que também existem no Manjaro, para que as versões do BigLinux ganhem.</p>
+        </article>
+        <article class="repo-card tilt" data-tilt>
+          <span class="repo-name">biglinux-testing</span>
+          <span class="repo-count">83 <small>pacotes*</small></span>
+          <p>Opcional. Recebe pacotes antes do <code>biglinux-stable</code>, para testes e validação pela comunidade antes de ir para o grande público.</p>
+        </article>
+        <article class="repo-card tilt" data-tilt>
+          <span class="repo-name">biglinux-stable</span>
+          <span class="repo-count">551 <small>pacotes*</small></span>
+          <p>O repositório principal de pacotes estáveis do BigLinux: ferramentas próprias, metapacote, kernels, drivers, temas e apps do catálogo.</p>
+        </article>
+        <article class="repo-card tilt" data-tilt>
+          <span class="repo-name">biglinux-extra</span>
+          <span class="repo-count">81 <small>pacotes*</small></span>
+          <p>Pacotes da AUR e de terceiros que o BigLinux empacota e disponibiliza para todo mundo, ampliando o que a base oferece.</p>
+        </article>
+      </div>
+      <p class="note">* Contagem exibida no índice de <a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> em 18 de dezembro de 2026: 792 pacotes somando 8,3 GB. Os números mudam com o tempo. O <code>biglinux-priority</code> é onde entrou o novo <strong>pamac 12.5.0-4</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Ordem no pacman.conf</p>
+          <h2>Priority primeiro, Manjaro depois.</h2>
+          <pre class="code-block"><code>[biglinux-priority]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-priority-mirrorlist
+
+# ... repositórios do Manjaro: [core], [extra], [multilib] ...
+
+[biglinux-testing]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-testing-mirrorlist
+
+[biglinux-stable]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-stable-mirrorlist
+
+[biglinux-extra]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-extra-mirrorlist</code></pre>
+          <p class="note">Os repositórios são assinados. O pacote <code>biglinux-keyring</code> traz a chave do BigLinux; o mirrorlist é marcado como <code>backup</code>, então suas edições locais são preservadas no upgrade.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Novidade 2026</p>
+          <h2>Pamac 12.5 no priority</h2>
+          <p class="lead">
+            O novo Pamac, refeito por <strong>BigBruno</strong> (Bruno Gonçalves)
+            com build em Rust/Cargo e interface GTK4/Libadwaita, foi publicado em
+            16/12/2026 no <code>biglinux-priority</code>.
+          </p>
+          <ul class="source-list">
+            <li><code>pamac</code> 12.5.0-4 — frontends de desktop e terminal; substitui <code>pamac-next</code>.</li>
+            <li><code>pamac-cli</code> — linha de comando, serviço de sessão e broker privilegiado; <code>libpamac</code> virou pacote de transição.</li>
+            <li><code>pamac-gtk</code> — interface GTK4 e Libadwaita; substitui <code>pamac-gtk3</code>.</li>
+            <li><code>big-store</code> 26.12.05 — pacote de transição: o Pamac substitui o Big Store e oferece removê-lo.</li>
+          </ul>
+          <p class="note">Código em <a href="https://github.com/biglinux/pamac">github.com/biglinux/pamac</a>. O <code>pamac-installer</code> também é usado pelo Big Driver Manager, com autorização via PolicyKit <code>org.manjaro.pamac.commit</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Na prática</p>
+          <h2>O caminho de um pacote</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">1</div>
+              <div class="timeline-card"><h3>Priority</h3><p>Pacote existe no Manjaro e no BigLinux? A build do BigLinux entra aqui e vence a base.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2</div>
+              <div class="timeline-card"><h3>Testing</h3><p>Se o pacote precisa de teste, passa antes pelo repositório opcional de testing.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">3</div>
+              <div class="timeline-card"><h3>Stable</h3><p>Chega ao biglinux-stable, o repositório principal para os usuários.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">4</div>
+              <div class="timeline-card"><h3>Extra</h3><p>AUR e terceiros ganham build próprio no biglinux-extra.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🌐</div>
+          <h3>Onde ver os pacotes</h3>
+          <p>O índice em <a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> mostra pacotes, versões, arquitetura, data e assinatura, com busca por repositório.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🔑</div>
+          <h3>Assinatura e confiança</h3>
+          <p>Cada pacote tem arquivo <code>.sig</code> e os repositórios usam <code>SigLevel = PackageRequired</code>. A chave fica no pacote <code>biglinux-keyring</code>.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🛒</div>
+          <h3>Além do pacman</h3>
+          <p>Além do <code>pacman</code>, o BigLinux traz o <strong>Pamac 12.5</strong> (GTK4/Libadwaita, com CLI e broker próprio), Flatpak e AppImage, e tem conversor automático de <code>.deb</code> e <code>.rpm</code> (debtap-mod / big-pkg-installer) para programas que só existem fora do mundo Arch. Veja os comandos em <a href="{{ url('/pacman-pamac') }}">Pacman e Pamac</a>.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🦉</div>
+          <h3>BigCommunity tem repo próprio</h3>
+          <p>O BigCommunity mantém <a href="https://repo.communitybig.org/">repo.communitybig.org</a> para testar pacotes específicos e ampliar o leque de programas das edições XFCE, GNOME e Cinnamon.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧑‍💻</div>
+          <h3>Código no GitHub</h3>
+          <p>A organização <a href="https://github.com/biglinux">github.com/biglinux</a> tem cerca de 290 repositórios públicos, incluindo <code>iso-profiles</code>, <code>biglinux-mirrorlist</code>, <code>biglinux-keyring</code> e os apps do catálogo.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧪</div>
+          <h3>ISO validada antes de sair</h3>
+          <p>O repositório <code>iso-profiles</code> descreve cada ISO e mantém um workflow “Build ISO” com gate openQA: a imagem só é publicada depois de bootar em BIOS/UEFI, instalar e abrir os apps gráficos.</p>
+        </article>
+      </div>
+      <p class="actions">
+        <a class="button" href="https://github.com/biglinux/biglinux-mirrorlist">Ver biglinux-mirrorlist</a>
+        <a class="button ghost" href="https://packages.biglinux.com.br/">Abrir índice de pacotes</a>
+      </p>
+    </div>
+  </section>
+{% endblock %}

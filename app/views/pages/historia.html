@@ -1,0 +1,221 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / História</p>
+      <p class="eyebrow">Desde 2004</p>
+      <h1>Uma distro brasileira que não largou o osso.</h1>
+      <p class="lead">
+        O BigLinux começou como uma modificação do Kurumin, passou por Ubuntu,
+        Deepin e finalmente chegou ao Manjaro/Arch. Em 22 anos, mudou de base
+        várias vezes, mas manteve a mesma ideia: Linux deveria simplesmente
+        funcionar.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="prose">
+          <h2>O começo em 2004</h2>
+          <p>
+            O primeiro BigLinux surgiu em <strong>2004</strong>, criado por
+            <strong>Bruno Gonçalves</strong>, como uma modificação do
+            <strong>Kurumin</strong>. O Kurumin rodava em mini CDs de 180 MB, então
+            carregava poucos programas. O BigLinux foi feito para caber em um CD
+            normal de 700 MB e, já nas primeiras versões, ocupava um pouco mais de
+            500 MB. A lista de programas era bem maior: suíte Office, suporte a
+            Java, editor de imagens e por aí vai.
+          </p>
+          <p>
+            A ideia não era criar mais um sistema para especialista. Era entregar
+            tudo pronto, configurado e em português. Essa obsessão por
+            facilidade de uso ajudou a definir o projeto por todas as décadas
+            seguintes.
+          </p>
+
+          <h2>O desktop 3D que rodou o mundo (2005)</h2>
+          <p>
+            O <strong>BigLinux 2.0</strong> ficou conhecido como a primeira
+            distribuição a oferecer um desktop 3D: as janelas podiam rodar e usar
+            transparência. Como a distro era só em português, virou notícia em
+            vários países — na época nem Google Translator existia para ajudar o
+            Bruno a entender os títulos.
+          </p>
+          <p>
+            A versão <strong>2.1</strong> chegou com chamadas de vídeo via webcam no
+            MSN, algo muito procurado na época. Também foi a versão com mais
+            programas instalados: quatro navegadores, emuladores e até Apache +
+            MySQL + PHP. Tanta coisa acabou gerando problemas nas atualizações.
+          </p>
+
+          <h2>3.0, 4.0 e o logo querido (2008)</h2>
+          <p>
+            O <strong>BigLinux 3.0</strong> trocou o Debian pelo Ubuntu, reduziu a
+            lista de programas e focou em estabilidade. Trouxe suporte a escrita
+            em NTFS e um discador com cadastro de provedores de acesso discado de
+            vários estados do Brasil — na época, internet discada era coisa séria.
+          </p>
+          <p>
+            O <strong>BigLinux 4.0</strong>, lançado em <strong>2008</strong>, foi
+            uma evolução enorme. O usuário <strong>Lunimare</strong> ajudou no
+            visual, criou o logotipo usado até hoje e ajudou em várias ferramentas.
+            A versão tinha 8 opções de tema já no boot, o <strong>Big-Desktop</strong>
+            para criar temas, o último desktop 3D e também o Compiz — aquele efeito
+            de janela pegando fogo ao fechar.
+          </p>
+
+          <h2>KDE3 acaba, BigBashView nasce (2012)</h2>
+          <p>
+            Com o fim do KDE3 veio o fim do <strong>Kommander</strong>, ferramenta
+            que sustentava o desenvolvimento do BigLinux. Depois de testes desde
+            2009, o projeto voltou em <strong>janeiro de 2012</strong> com o
+            <strong>BigLinux 11.10</strong> e depois o <strong>12.04</strong>.
+          </p>
+          <p>
+            A grande novidade técnica veio de uma ideia do Bruno que
+            <strong>Thomaz dos Reis</strong> transformou em realidade: o
+            <strong>BigBashView</strong>, que renderiza scripts em uma janela de
+            navegador/webview usando HTML, CSS e JavaScript. Ele é usado até hoje.
+            O 12.04 também foi a última versão com suporte a conexão discada.
+          </p>
+
+          <h2>União Livre, Kaiana e Deepin (2012–2017)</h2>
+          <p>
+            Em 2012, o projeto tentou juntar distros brasileiras no
+            <strong>União Livre</strong>. A ideia não atraiu outras distros, mas rendeu
+            o <strong>Kaiana 14.04</strong>, quase um BigLinux 14.04, com ajuda de
+            Rafael Neri e Paulo Giovanni. O nome BigLinux continuou mais forte.
+          </p>
+          <p>
+            Em <strong>2017</strong>, o BigLinux ganhou uma base
+            <strong>Deepin</strong> e virou a <strong>versão 7.10</strong>, com
+            Cinnamon e o desktop do Deepin. Foi a única versão sem KDE e trouxe
+            menos diferenciais em relação à base. A dificuldade de manter KDE
+            estável ali fez o projeto voltar ao Debian/Ubuntu.
+          </p>
+
+          <h2>19.04: BTRFS, ZSTD e 30 webapps (2019)</h2>
+          <p>
+            O <strong>BigLinux 19.04</strong> voltou para Ubuntu (depois de testes com
+            Debian) e trouxe o <strong>BTRFS com compactação ZSTD</strong>, com
+            snapshots automáticos e configurações para Grub e gerenciador de
+            pacotes. Tiago J. Silva ajudou nessa parte de BTRFS/ZSTD.
+          </p>
+          <p>
+            Foi também a versão com mais de <strong>30 webapps</strong>, interface
+            para instalar/remover kernels, configurar drivers e Grub, instalar
+            fontes proprietárias (Arial, Times New Roman), suporte a DRM e Flash.
+            Tudo somando menos de 1 MB de webapps.
+          </p>
+
+          <h2>2021: o salto para Manjaro/Arch</h2>
+          <p>
+            De acordo com o próprio site e o fórum, o BigLinux passou a usar o
+            <strong>Manjaro Linux</strong> como base por volta do início de
+            <strong>2021</strong>. A primeira versão de testes saiu em junho de
+            2021, e a beta pública de base Manjaro foi anunciada em
+            <strong>julho de 2022</strong>.
+          </p>
+          <p>
+            A mudança trouxe KDE Plasma recente, o modelo
+            <strong>rolling release</strong> e compatibilidade com pacman, além de
+            repositórios próprios. Também exigiu adaptar o conversor de pacotes
+            <code>.deb</code> para instalar programas nacionais na base Manjaro.
+            Em dezembro de 2022, o projecto já oferecia kernels Xanmod, Liquorix,
+            Zen, TKG e CachyOS.
+          </p>
+
+          <h2>2025–2026: Taliabu, novo site e Pamac 12.5</h2>
+          <p>
+            Em <strong>2025</strong> o BigLinux consolidou a base Manjaro/Arch com
+            o BigCommunity ganhando tração: o Ashyterm virou terminal padrão, o
+            BigOCRPDF foi reescrito em Python + GTK4 e o Big Video Converter
+            entrou nas edições em maio. A comunidade lançou ainda apps próprios
+            como Tac Writer, Big Shot e AppImage Creator.
+          </p>
+          <p>
+            Em <strong>2026</strong> o BigCommunity estreou um site novo e
+            publicou releases como <em>Whiskered Stable</em> (fevereiro),
+            <strong>Taliabu</strong> (19 de julho, com GNOME, XFCE e Cinnamon no
+            kernel 6.18) e <em>Powerful Cinnamon</em> (10 de setembro). O
+            repositório próprio passou de 100 pacotes, com nomes como AshyWall,
+            BigRecorder, Big Gnome Center, Big Clipboard e Ashy Pass.
+          </p>
+          <p>
+            No BigLinux, o destaque veio em <strong>dezembro de 2026</strong>: o
+            <strong>Pamac 12.5</strong>, refeito por <strong>BigBruno</strong> em
+            Rust/Cargo + GTK4/Libadwaita, entrou no <code>biglinux-priority</code>
+            e substituiu o Big Store e o antigo <code>pamac-next</code>. As ISOs
+            atuais usam base Manjaro 27.1 “Caldonia”, com Plasma 6.8 ou GNOME 51
+            na edição comunitária, e kernels <code>linux-big</code> 7.3 e
+            <code>linux-big72</code>.
+          </p>
+          <p>
+            O site oficial de 2026 fala em <strong>238 ferramentas exclusivas</strong>,
+            IA embutida, áudio com IA e o desktop Linux mais bonito —
+            modestamente, como eles mesmos brincam. O lema continua o mesmo:
+            <strong>“Em busca do sistema perfeito”</strong>. Depois de 22 anos,
+            ainda livres e ainda em busca.
+          </p>
+          <p>
+            O lema continua o mesmo: <strong>“Em busca do sistema perfeito”</strong>.
+            Depois de 22 anos, ainda livres e ainda em busca.
+          </p>
+
+          <h2>Fontes</h2>
+          <ul class="source-list">
+            <li><a href="https://wiki.biglinux.com.br/pt-br/historia-do-biglinux">Wiki BigLinux — A História do BigLinux</a> (texto de base de Bruno Gonçalves)</li>
+            <li><a href="https://www.biglinux.com.br/pt-br/about/timeline">Site oficial — O BigLinux ao longo dos anos</a></li>
+            <li><a href="https://www.biglinux.com.br/ja-temos-uma-versao-beta-do-biglinux-com-base-manjaro">Site oficial — beta com base Manjaro (2022)</a></li>
+            <li><a href="https://forum.biglinux.com.br/d/2547-biglinux-da-base-ubuntu-para-base-manjaro">Fórum — BigLinux da base Ubuntu para base Manjaro</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/about">Site oficial — O que é o BigLinux</a></li>
+            <li><a href="https://packages.biglinux.com.br/">packages.biglinux.com.br — pamac 12.5.0-4 e big-store (pacote de transição)</a></li>
+            <li><a href="https://communitybig.org/notas-de-lancamento/">BigCommunity — notas de lançamento (Taliabu e Powerful Cinnamon)</a></li>
+          </ul>
+        </div>
+
+        <aside class="panel">
+          <p class="eyebrow">Resumo rapidinho</p>
+          <h2>Linha do tempo</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2004</div>
+              <div class="timeline-card"><h3>Nasce o BigLinux</h3><p>Modificação do Kurumin, criada por Bruno Gonçalves, com mais programas em um CD de 700 MB.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2005</div>
+              <div class="timeline-card"><h3>Desktop 3D</h3><p>BigLinux 2.0 chama atenção internacional com janelas 3D e transparência; 2.1 traz webcam no MSN.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2008</div>
+              <div class="timeline-card"><h3>BigLinux 4.0</h3><p>Lunimare cria o logo usado até hoje; 8 temas, Big-Desktop e Compiz.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2012</div>
+              <div class="timeline-card"><h3>BigBashView</h3><p>Thomaz dos Reis cria a ferramenta que renderiza scripts em webview; versões 11.10 e 12.04.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2017</div>
+              <div class="timeline-card"><h3>Base Deepin</h3><p>BigLinux 7.10 usa Deepin e Cinnamon; única versão sem KDE.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2019</div>
+              <div class="timeline-card"><h3>BTRFS + ZSTD</h3><p>BigLinux 19.04 com snapshots automáticos, 30+ webapps e ferramentas de kernel, drivers e Grub.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2021</div>
+              <div class="timeline-card"><h3>Manjaro/Arch</h3><p>Migração para base Manjaro, rolling release, KDE Plasma atualizado e repositórios próprios.</p></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2026</div>
+              <div class="timeline-card"><h3>22 anos, Taliabu e Pamac 12.5</h3><p>ISOs comunitárias Taliabu e Powerful Cinnamon, novo site, Pamac 12.5 em Rust/GTK4, 238 ferramentas exclusivas e 32 idiomas.</p></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+{% endblock %}

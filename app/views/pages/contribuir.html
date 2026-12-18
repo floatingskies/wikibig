@@ -1,0 +1,112 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Contribuir</p>
+      <p class="eyebrow">Todo mundo tem algo a somar</p>
+      <h1>Não precisa ser dev sênior para ajudar o Big.</h1>
+      <p class="lead">
+        O BigLinux é feito por voluntários. Tem espaço para quem programa, para
+        quem traduz, para quem desenha, para quem escreve, para quem testa e para
+        quem só sabe explicar bem no fórum. Escolha o que combina com seu tempo.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Formas de ajudar</p>
+        <h2>Seis caminhos para entrar no mutirão.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Contribua com código</h3>
+          <p>Envie melhorias, corrija bugs e desenvolva novas ferramentas. Todo o código está no <a href="https://github.com/biglinux">GitHub do BigLinux</a> e do <a href="https://github.com/big-comm">BigCommunity</a>.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎬</div>
+          <h3>Crie conteúdo</h3>
+          <p>Faça tutoriais, vídeos, artigos, lives ou cursos. A comunidade cresce quando o conhecimento circula. O canal oficial é o <a href="https://www.youtube.com/@BigLinuxx">YouTube @BigLinuxx</a>.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>Ajude no suporte</h3>
+          <p>Responda dúvidas no <a href="https://forum.biglinux.com.br/">fórum</a> e ajude iniciantes no <a href="https://t.me/biglinux">Telegram</a>. Sua experiência pode destravar o problema de outra pessoa.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🌍</div>
+          <h3>Traduza o BigLinux</h3>
+          <p>Ajude a levar o sistema para mais idiomas. São 32 opções de idioma no site oficial, e interfaces, documentação e conteúdo vivem precisando de revisão.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🐞</div>
+          <h3>Teste e reporte</h3>
+          <p>Teste novas versões, reporte bugs com passos claros e sugira melhorias. O feedback da comunidade vira melhoria de produto.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">💛</div>
+          <h3>Doe o que puder</h3>
+          <p>Doações ajudam a manter servidores, CDN e desenvolvimento. Veja as opções no <a href="https://www.biglinux.com.br/pt-br/contribute/donate">site oficial</a> e no <a href="https://www.patreon.com/bigcommunity">Patreon do BigCommunity</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Seu primeiro pull request</p>
+          <h2>Um passo de cada vez.</h2>
+          <ol class="source-list">
+            <li>Escolha um repositório em <a href="https://github.com/biglinux">github.com/biglinux</a> ou <a href="https://github.com/big-comm">github.com/big-comm</a>.</li>
+            <li>Leia o README e, se existir, o CONTRIBUTING.md. O BigBashView, por exemplo, tem um guia próprio.</li>
+            <li>Abra uma issue ou comente em uma existente antes de mudar algo grande.</li>
+            <li>Faça um fork, crie uma branch pequena e mantenha os commits claros.</li>
+            <li>Teste no BigLinux (ou Manjaro/Arch) com a stack do app: Python ou Rust + GTK4.</li>
+            <li>Abra o pull request explicando o que mudou, por que e como testar.</li>
+            <li>Seja gentil na revisão. Código livre é trabalho coletivo.</li>
+          </ol>
+          <div class="callout green">
+            <strong>Dica de ouro:</strong> correções pequenas e bem explicadas são
+            mais fáceis de revisar do que um PR gigante. Comece por um bug, uma
+            tradução ou uma melhoria de interface.
+          </div>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Canais abertos</p>
+          <h2>Onde a conversa acontece.</h2>
+          <ul class="source-list">
+            <li><strong>Fórum:</strong> <a href="https://forum.biglinux.com.br/">forum.biglinux.com.br</a> — dúvidas, sugestões e ideias que viram recurso.</li>
+            <li><strong>Telegram BigLinux:</strong> <a href="https://t.me/biglinux">t.me/biglinux</a></li>
+            <li><strong>Telegram BigCommunity:</strong> <a href="https://t.me/BigLinuxCommunity">t.me/BigLinuxCommunity</a></li>
+            <li><strong>GitHub BigLinux:</strong> <a href="https://github.com/biglinux">github.com/biglinux</a></li>
+            <li><strong>GitHub BigCommunity:</strong> <a href="https://github.com/big-comm">github.com/big-comm</a></li>
+            <li><strong>Wiki:</strong> <a href="https://wiki.biglinux.com.br/pt-br/home">wiki.biglinux.com.br</a></li>
+            <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@BigLinuxx">@BigLinuxx</a></li>
+          </ul>
+          <p class="note">Ao criar conteúdo independente, deixe claro que o material não é oficial e não tem endosso do projeto. O BigLinux incentiva a criação comunitária, mas pede responsabilidade com a marca.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow">Ainda não sabe o que escolher?</p>
+          <h2>Comece pelas linguagens.</h2>
+          <p>Veja qual stack combina com você: Python para rapidez, Rust para performance e GTK4/Libadwaita para a interface.</p>
+        </div>
+        <div class="actions">
+          <a class="button" href="{{ url('/linguagens') }}">Ver linguagens recomendadas</a>
+          <a class="button ghost" href="{{ url('/apps') }}">Inspirar nos apps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

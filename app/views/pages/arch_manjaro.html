@@ -1,0 +1,211 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Base Arch/Manjaro</p>
+      <p class="eyebrow">Arch → Manjaro → BigLinux</p>
+      <h1>Três camadas, um só sistema.</h1>
+      <p class="lead">
+        O BigLinux não reinventou o gerenciador de pacotes nem o kernel. Ele
+        pega o Arch Linux, passa pelo Manjaro e coloca por cima as ferramentas,
+        os temas e os apps que fazem o “jeito Big” de ser. Entender essa pilha
+        evita 90% das dúvidas de iniciante e dá poderes de veterano.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🏗️</div>
+          <h3>Arch Linux</h3>
+          <p>O alicerce. Traz o <code>pacman</code>, o formato <code>.pkg.tar.zst</code>, o AUR, os PKGBUILDs, o systemd e a filosofia de atualização contínua (rolling release). O Arch fornece os pacotes base e a documentação mais completa do mundo Linux: a Arch Wiki.</p>
+          <div class="chip-row"><span class="tag">pacman</span><span class="tag">rolling release</span><span class="tag">AUR</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">⛰️</div>
+          <h3>Manjaro</h3>
+          <p>Pega o Arch e adiciona curadoria. Os pacotes passam por branches <strong>unstable → testing → stable</strong>, com atraso proposital para testar antes. Traz também o instalador Calamares, o <strong>mhwd</strong> (detecção de hardware), gerenciador de kernels e o Pamac.</p>
+          <div class="chip-row"><span class="tag green">branches</span><span class="tag green">mhwd</span><span class="tag green">Calamares</span></div>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🇧🇷</div>
+          <h3>BigLinux</h3>
+          <p>Entra por cima com os repositórios próprios, kernels <code>linux-big</code>, BTRFS + ZSTD por padrão, snapshots, 238 ferramentas exclusivas, tema e layouts, apps em GTK4 e o novo Pamac 12.5. É o que transforma a base em um desktop pronto para usar.</p>
+          <div class="chip-row"><span class="tag yellow">repos próprios</span><span class="tag yellow">BTRFS + ZSTD</span><span class="tag yellow">apps Big</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">O que vem de cada camada</p>
+        <h2>Quem faz o quê.</h2>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>Do Arch Linux</h3>
+          <ul class="source-list">
+            <li><strong>pacman</strong> e a biblioteca ALPM para instalar, remover e consultar pacotes.</li>
+            <li><strong>Repositórios core, extra e multilib</strong> (no Manjaro, adaptados e sincronizados).</li>
+            <li><strong>AUR</strong> — Arch User Repository, com receitas mantidas pela comunidade.</li>
+            <li><strong>PKGBUILD</strong> e <code>makepkg</code> para compilar pacotes.</li>
+            <li><strong>systemd</strong>, udev e a estrutura de serviços do sistema.</li>
+            <li><strong>Rolling release:</strong> não existe “BigLinux 27”; existe um sistema que evolui continuamente.</li>
+            <li><strong>Arch Wiki:</strong> quase tudo sobre Arch vale para o BigLinux, com adaptações de nome de pacote.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Do Manjaro</h3>
+          <ul class="source-list">
+            <li><strong>Branches:</strong> o Manjaro testa os pacotes do Arch antes de liberar no stable.</li>
+            <li><strong>Calamares:</strong> instalador gráfico amigável usado nas ISOs.</li>
+            <li><strong>mhwd:</strong> detecção de hardware e escolha de drivers proprietários; no BigLinux aparece como <code>mhwd-biglinux</code>.</li>
+            <li><strong>Kernels gerenciáveis:</strong> vários kernels instalados lado a lado, com LTS, RT e versões mais novas.</li>
+            <li><strong>Pamac:</strong> gerenciador gráfico com suporte a AUR, Flatpak, Snap e AppImage.</li>
+            <li><strong>Curadoria de atualizações:</strong> pacotes chegam em conjunto, reduzindo o risco de quebra.</li>
+            <li><strong>Manjaro 27.x Caldonia:</strong> série atual em dezembro de 2026, com Plasma 6.8, GNOME 51 e Cinnamon 6.8.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">A camada Big</p>
+        <h2>O que o BigLinux adiciona.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card"><div class="card-icon" aria-hidden="true">📦</div><h3>Quatro repositórios próprios</h3><p><code>biglinux-priority</code> vem antes do Manjaro e faz as builds do Big vencerem. Depois entram <code>testing</code>, <code>stable</code> e <code>extra</code>. São 792 pacotes assinados no total (18/12/2026).</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🧊</div><h3>BTRFS + ZSTD</h3><p>Sistema de arquivos BTRFS com compactação ZSTD por padrão, snapshots automáticos e integração com Timeshift.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🐧</div><h3>Kernel linux-big</h3><p>Kernel otimizado baseado no CachyOS, com correções de hardware do BigLinux. A série 7.2 é a recomendada e a 7.3 aparece como teste; cada série é um pacote próprio.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🧰</div><h3>238 ferramentas exclusivas</h3><p>BigControlCenter, Big Driver Manager, Theme Manager, WebApps, Gerenciador de Swap, controle parental, BigCam e uma lista enorme de utilitários.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🛒</div><h3>Novo Pamac 12.5</h3><p>Reformulado por Bruno Gonçalves (BigBruno), com frontend GTK4/Libadwaita, CLI, serviço de sessão e broker privilegiado. Substituiu o antigo Big Store.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🔄</div><h3>Conversor de pacotes</h3><p><code>big-pkg-installer</code> e o conversor derivado do debtap permitem instalar programas nacionais distribuídos em <code>.deb</code> e <code>.rpm</code>.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🎨</div><h3>Visual e idioma</h3><p>Tema azul, seis layouts de desktop, harmonização GTK/Qt com Kvantum, 32 idiomas no sistema e 238 ferramentas em português do Brasil.</p></article>
+        <article class="card"><div class="card-icon" aria-hidden="true">🦉</div><h3>BigCommunity</h3><p>Edições comunitárias com XFCE, GNOME e Cinnamon, repositório próprio (<code>repo.communitybig.org</code>) e apps como Ashyterm, Big Shot e AshyWall.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Ordem no pacman</p>
+          <h2>Priority antes do Manjaro.</h2>
+          <pre class="code-block"><code>[biglinux-priority]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-priority-mirrorlist
+
+# ... [core], [extra], [multilib] do Manjaro ...
+
+[biglinux-testing]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-testing-mirrorlist
+
+[biglinux-stable]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-stable-mirrorlist
+
+[biglinux-extra]
+SigLevel = PackageRequired
+Include = /etc/pacman.d/biglinux-extra-mirrorlist</code></pre>
+          <p class="note">O pacote <code>biglinux-mirrorlist</code> instala os arquivos de mirrorlist; o <code>biglinux-keyring</code> traz as chaves de confiança. Veja a explicação completa em <a href="{{ url('/repositorios') }}">Repositórios</a>.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Versões de referência</p>
+          <h2>Dezembro de 2026.</h2>
+          <table>
+            <tbody>
+              <tr><td>Base Manjaro</td><td>série 27.x <strong>Caldonia</strong> (27.1 em 17/12/2026)</td></tr>
+              <tr><td>KDE Plasma</td><td>6.8.4 (Gear 26.12, Frameworks 6.33)</td></tr>
+              <tr><td>GNOME / Cinnamon</td><td>51.2 / 6.8</td></tr>
+              <tr><td>Mesa / NVIDIA</td><td>26.3.2 / 620.85.02 e 580.196.11</td></tr>
+              <tr><td>PipeWire / FFmpeg / Qt</td><td>1.6.12 / 9.1 / 6.12.1</td></tr>
+              <tr><td>Kernels Manjaro</td><td>6.1, 6.6, 6.12, 6.18, 7.3 e 7.4-rc</td></tr>
+              <tr><td>ISO BigLinux</td><td>biglinux_2026-10-03 (k612, k618 recomendado, k72)</td></tr>
+              <tr><td>BigCommunity</td><td>ISOs Taliabu (ago/2026) e Powerful Cinnamon (set/2026), kernel 6.18</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Números mudam rápido no rolling release. Use <code>pacman -Q pacote</code> e <code>uname -r</code> para saber o que está instalado na sua máquina.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Na prática</p>
+        <h2>O que muda no dia a dia.</h2>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Você ganha</th><th>Você precisa cuidar</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Atualizações contínuas, sem reinstalar para ter Plasma/kernel novos.</td><td>Leia avisos de atualização grande antes de aplicar. Atualize sempre o sistema inteiro com <code>-Syu</code>.</td></tr>
+            <tr><td>Kernels lado a lado: se um der problema, escolha o antigo no GRUB.</td><td>Não remova o kernel que está em uso nem o último que funcionava.</td></tr>
+            <tr><td>Snapshots BTRFS para voltar atrás.</td><td>Configure o Timeshift e teste uma restauração antes de precisar.</td></tr>
+            <tr><td>Pacotes nativos + Flatpak + AppImage + conversão de .deb/.rpm.</td><td>Evite misturar fontes para o mesmo programa; .deb convertido nem sempre é suportado.</td></tr>
+            <tr><td>Acesso ao AUR pelo Pamac.</td><td>AUR é compilado por você, sem suporte oficial. Revise o PKGBUILD.</td></tr>
+            <tr><td>Arch Wiki como manual.</td><td>Nomes de pacotes e caminhos do Manjaro/BigLinux podem ser diferentes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout green">
+        <strong>Em uma frase:</strong> o Arch dá o poder, o Manjaro dá a estabilidade
+        e o BigLinux dá a experiência de uso. Você pode ficar no bonito e simples,
+        ou descer até o terminal — os dois caminhos funcionam.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Glossário rapidinho</p>
+          <h2>Palavras que aparecem por aqui.</h2>
+          <ul class="source-list">
+            <li><strong>Rolling release:</strong> atualização contínua, sem versões fechadas.</li>
+            <li><strong>ALPM:</strong> biblioteca que o pacman usa para gerenciar pacotes.</li>
+            <li><strong>AUR:</strong> repositório da comunidade do Arch com receitas de compilação.</li>
+            <li><strong>PKGBUILD:</strong> receita que diz como compilar e empacotar um programa.</li>
+            <li><strong>BTRFS:</strong> sistema de arquivos com snapshots e subvolumes.</li>
+            <li><strong>ZSTD:</strong> compactação usada por padrão no BTRFS do BigLinux.</li>
+            <li><strong>Kernel LTS / RT:</strong> versão de suporte longo / tempo real.</li>
+            <li><strong>mhwd:</strong> gerenciador de hardware e drivers do Manjaro.</li>
+            <li><strong>Wayland / X11:</strong> protocolos de sessão gráfica; o Plasma 6.8 está aposentando o X11.</li>
+            <li><strong>Snapshot:</strong> foto do sistema para restauração.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Fontes</p>
+          <h2>Para ir mais fundo.</h2>
+          <ul class="source-list">
+            <li><a href="https://www.biglinux.com.br/perguntas-frequentes">Perguntas frequentes do BigLinux</a> — confirma a base Manjaro/Arch.</li>
+            <li><a href="https://github.com/biglinux/biglinux-mirrorlist">biglinux-mirrorlist</a> — ordem dos repositórios no pacman.</li>
+            <li><a href="https://github.com/biglinux/big-kernel">big-kernel</a> — kernel linux-big baseado em CachyOS.</li>
+            <li><a href="https://forum.biglinux.com.br/d/2547-biglinux-da-base-ubuntu-para-base-manjaro">Fórum: migração para base Manjaro</a></li>
+            <li><a href="https://forum.manjaro.org/t/stable-update-2026-12-17-gnome-51-2-plasma-6-8-4-cosmic-1-12-0/191968">Manjaro 27.1 Caldonia (17/12/2026)</a></li>
+            <li><a href="https://iso.biglinux.com.br/downloads.html">ISOs atuais do BigLinux</a></li>
+            <li><a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> — pacotes e contagens atualizadas.</li>
+          </ul>
+          <p class="actions">
+            <a class="button" href="{{ url('/pacman-pamac') }}">Próximo: Pacman e Pamac</a>
+            <a class="button ghost" href="{{ url('/desktops') }}">Ver desktops</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

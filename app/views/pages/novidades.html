@@ -1,0 +1,179 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Novidades</p>
+      <p class="eyebrow">Linha do tempo · 2025 → 2026</p>
+      <h1>O BigLinux de 2025 pra cá mudou de galope.</h1>
+      <p class="lead">
+        Foram apps reescritos em Rust e GTK4, zswap no lugar do ZRAM, ISOs
+        novas do BigCommunity, o novo Pamac 12.5 feito pelo BigBruno, kernels
+        linux-big e um monte de ferramentas novas. Aqui está o apanhado do que
+        mudou de 2025 até dezembro de 2026, separado por ano e por área.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">2025</p>
+        <h2>O ano em que o BigCommunity ficou adulto.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">Fev</div>
+          <div class="timeline-card"><h3>Base 6.12 e leitores novos</h3><p>Kernel 6.12 do Manjaro, XFCE 4.20, GNOME 47.4, Cinnamon 6.4.6. O Evince dá lugar ao Papers como leitor de PDF; swap.conf é corrigido.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Mar</div>
+          <div class="timeline-card"><h3>App de data/hora e áudio gapless</h3><p>BigCommunity cria seu próprio app de ajuste de data/hora (Elton Fabrício). Entram o player gapless e o power-profile-daemon; saem Amerol e manjaro-application-utility.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Abr</div>
+          <div class="timeline-card"><h3>GNOME 48 e fim do Big Store antigo</h3><p>As ISOs do BigCommunity removem o pacote antigo da Big Store e ganham um novo gerenciador de webapps em Python + GTK. O Thunar recebe novas abas e ajustes visuais.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Mai</div>
+          <div class="timeline-card"><h3>Big Video Converter e terminal no Nautilus</h3><p>GNOME 48.1; o Nautilus ganha terminal embutido no F4; chega o Big Video Converter. Na base XFCE, o Celluloid passa a substituir o VLC.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Jul</div>
+          <div class="timeline-card"><h3>BigOCRPDF em GTK4 e visual mais coeso</h3><p>Novo BigOCRPDF em Python + GTK4, tela de idiomas do Live refeita, tema Kvantum melhorado para combinar Qt e GTK, pacote comm-release com a versão da ISO e correções no Brave e no Big Video Converter.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Set</div>
+          <div class="timeline-card"><h3>Ashyterm vira terminal padrão</h3><p>O terminal feito pela comunidade substitui o padrão nas três edições. O gnome-monitor dá lugar ao Resources; atualizações do Pamac são desativadas no modo Live.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Out</div>
+          <div class="timeline-card"><h3>Ashyterm com SSH melhor e Calamares Legacy</h3><p>Ashyterm ganha seleção de abas para comandos em múltiplas sessões, túneis e busca recursiva. Calamares é corrigido para instalação em modo Legacy e o Luminance controla brilho fora do GNOME.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Dez</div>
+          <div class="timeline-card"><h3>Preparação para 2026</h3><p>BigCommunity anuncia mudanças na equipe e novos Big Apps para o ano seguinte; a base de apps já estava toda em Python + GTK4.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">2026</p>
+        <h2>O ano do Pamac novo, do zswap e das ISOs Taliabu.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">Fev</div>
+          <div class="timeline-card"><h3>Site novo, Big GNOME “Whiskered Stable” e Big Remote Play</h3><p>BigCommunity estreia site novo e a ISO Whiskered Stable: zswap substitui o ZRAM com sistema instalado, o redutor de ruído é reescrito em Rust + Python, o Big Hardware Info nasce de novo em Python + GTK4, entram Big Network Info e Big Audio Converter, e o Copyous substitui o Pano. O repositório do Big Remote Play também nasce em fevereiro.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Mar</div>
+          <div class="timeline-card"><h3>BigCam, Big Parental Controls e Cinnamon</h3><p>Nascem BigCam e Big Parental Controls (com perfis de idade do ECA Digital / Lei 15.211/2025, filtro DNS local e limites de tempo). O BigCommunity lança a ISO Cinnamon no fim de março e o Big Gnome Center começa a ser desenvolvido.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Mai</div>
+          <div class="timeline-card"><h3>Big Shot, Ashy Pass e animação de boot</h3><p>Big Shot e Ashy Pass entram no dia a dia da comunidade. O BigCommunity ganha uma animação de inicialização própria e o Nautilus 50.2 recebe terminal integrado mais completo.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Jul</div>
+          <div class="timeline-card"><h3>ISOs Taliabu: GNOME, XFCE e Cinnamon</h3><p>BigRecorder entra em todas as edições; BigOCRPDF exporta Markdown e em lote; Plymouth ganha animação nova com opção de esconder mensagens de boot; Fastfetch é traduzido; Ashyterm/gerenciador de arquivos recebem SSH, Tailscale SSH, SFTP, rsync e OSC52. O AppImage Creator chega à 1.4.0 e Leonardo da Costa contribui com novos papéis de parede.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Ago</div>
+          <div class="timeline-card"><h3>Layout Switcher com motor próprio</h3><p>O dock e a taskbar do BigCommunity deixam de depender de serviços legados e passam a rodar em um runtime feito do zero: magnificação de ícones, opacidade nativa, ícone adaptativo e transições de fullscreen mais estáveis.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Set</div>
+          <div class="timeline-card"><h3>Ícones de pasta seguem a cor de destaque</h3><p>No GNOME do BigCommunity, a cor de realce do sistema passa a colorir também os ícones das pastas do Nautilus. A ISO Powerful Cinnamon (10/09/2026) sai com kernel 6.18.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Out</div>
+          <div class="timeline-card"><h3>Big Gnome Center completo e Big Clipboard</h3><p>Novo Calamares com a cara do BigCommunity; cores integradas, marcações e ícones de pastas, temas de cursor e Big Clipboard (histórico com busca, Markdown, tags e fixação). O Big Blocks dá lugar ao Pulse. Big Remote Play chega ao stable (26.10.07).</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Nov</div>
+          <div class="timeline-card"><h3>AshyWall e mais estabilidade</h3><p>AshyWall, a biblioteca de papéis de parede em Python + GTK4/Libadwaita, entra em testes no BigCommunity com 29 idiomas. BigCam 4.5 e correções no auto-unlock-pacman (BigBruno) aparecem no repositório.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Dez</div>
+          <div class="timeline-card"><h3>Pamac 12.5 do BigBruno e Manjaro 27.1</h3><p>O novo Pamac 12.5.0-4, refeito por Bruno Gonçalves (BigBruno), entra no biglinux-priority em 16/12 com GTK4/Libadwaita, CLI, broker e plugins; o Big Store vira transição. Em 17/12 o Manjaro 27.1 Caldonia traz Plasma 6.8.4, GNOME 51.2, Cinnamon 6.8, Mesa 26.3.2 e NVIDIA 620.85.02. A ISO atual do BigLinux é de 03/10/2026, com kernels 6.12, 6.18 (recomendado) e 7.2.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Por área</p>
+        <h2>O que melhorou de verdade.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⚡</div>
+          <h3>Desempenho e memória</h3>
+          <p>Troca do ZRAM pelo zswap nas edições com sistema instalado, kernel <code>linux-big</code> baseado em CachyOS (7.2 recomendado, 7.3 em teste), <code>bpftune-git</code> para ajuste dinâmico de rede, power-profiles-daemon e escalonadores sched_ext com patches scx_cosmos.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔐</div>
+          <h3>Segurança e privacidade</h3>
+          <p>Big Parental Controls com ECA Digital, ACLs, PAM, nftables e histórico local; Ashy Pass com Argon2/AES-256, PIN e cofre local; <code>big-grub-config</code>, <code>big-secureboot</code> e ferramentas de resgate de armazenamento.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎬</div>
+          <h3>Criação e produtividade</h3>
+          <p>Big Shot (captura, OCR, webcam, gravação com GPU), BigRecorder (Rust + GStreamer), BigOCRPDF com Markdown e lote, Big Audio/Video Converter, Big Clipboard, AshyWall e Tac Writer com revisão de texto por IA.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>Visual e GNOME</h3>
+          <p>Big Gnome Center com seis layouts, cores de destaque, fontes do Google Fonts, efeitos (Desktop Cube, Magic Lamp, Compiz), Frosted Glass no GNOME 50/51, 29 idiomas e Layout Switcher com runtime próprio.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🛠️</div>
+          <h3>Desenvolvimento</h3>
+          <p>Pamac 12.5 refeito por BigBruno (GTK4/Libadwaita, CLI, broker), Ashyterm, AppImage Creator 1.4.0, Big Remote Play (Python + GTK4, Sunshine/Moonlight), BigCam 4.5, reescritas em Rust e novos repositórios no GitHub.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌎</div>
+          <h3>Comunidade e distribuição</h3>
+          <p>Site novo do BigCommunity, ISOs Taliabu para GNOME/XFCE/Cinnamon, repositório próprio com 114 pacotes, 29 idiomas nos apps novos, papel de parede enviado por integrante da comunidade e documentação de lançamento em português.</p>
+        </article>
+      </div>
+      <div class="callout green">
+        <strong>Quer testar?</strong> As novidades mais recentes chegam primeiro
+        no repositório <code>community-testing</code> do BigCommunity e no
+        <code>biglinux-testing</code>. Use com snapshot ativo e reporte o que
+        encontrar no fórum ou no Telegram.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <p class="eyebrow">Fontes</p>
+        <h2>O que foi consultado.</h2>
+        <ul class="source-list">
+          <li><a href="https://communitybig.org/notas-de-lancamento">BigCommunity — Notas de lançamento</a> (2025 e início de 2026)</li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/taliabu-chegou-e-164287785">Taliabu chegou (19/07/2026)</a></li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/layout-switcher-168225438">Layout Switcher (31/08/2026)</a></li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/novidades-do-e-171358067">Novidades de outubro de 2026</a></li>
+          <li><a href="https://www.patreon.com/BigCommunity/posts/ashywall-de-de-174066864">AshyWall (01/11/2026)</a></li>
+          <li><a href="https://plus.diolinux.com.br/t/bigcommunity-novo-site-nova-iso-gnome/80578">BigCommunity, novo site e nova ISO GNOME (03/02/2026)</a></li>
+          <li><a href="https://packages.biglinux.com.br/">packages.biglinux.com.br</a> — metadados do Pamac 12.5.0-4 e do big-store de transição</li>
+          <li><a href="https://forum.manjaro.org/t/stable-update-2026-12-17-gnome-51-2-plasma-6-8-4-cosmic-1-12-0/191968">Manjaro 27.1 Caldonia (17/12/2026)</a></li>
+          <li><a href="https://github.com/biglinux/big-kernel">biglinux/big-kernel</a>, <a href="https://github.com/biglinux/big-remote-play">big-remote-play</a>, <a href="https://github.com/biglinux/bigcam">bigcam</a>, <a href="https://github.com/biglinux/bigrecorder">bigrecorder</a></li>
+          <li><a href="https://iso.communitybig.org/">iso.communitybig.org</a> e <a href="https://iso.biglinux.com.br/downloads.html">ISOs do BigLinux</a></li>
+        </ul>
+        <p class="actions">
+          <a class="button" href="{{ url('/apps') }}">Ver os apps novos</a>
+          <a class="button ghost" href="{{ url('/fontes') }}">Todas as fontes</a>
+        </p>
+      </div>
+    </div>
+  </section>
+{% endblock %}

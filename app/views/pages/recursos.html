@@ -1,0 +1,236 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Recursos</p>
+      <p class="eyebrow">O que vem pronto</p>
+      <h1>Não é só Linux. É Linux com botão.</h1>
+      <p class="lead">
+        O BigLinux pega recursos que normalmente exigem terminal, arquivos de
+        configuração e reza braba, e coloca tudo em janelas GTK4 bonitas. A base
+        é Manjaro/Arch, com pacman, repositórios próprios e KDE Plasma.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">A base</p>
+        <h2>Manjaro por baixo, BigLinux por cima.</h2>
+        <p class="lead">
+          O BigLinux é baseado no Manjaro, que por sua vez é baseado no Arch Linux.
+          Isso dá atualizações contínuas (rolling release), acesso ao pacman e uma
+          camada de ferramentas próprias para deixar o dia a dia mais fácil.
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧱</div>
+          <h3>Base Arch/Manjaro</h3>
+          <p>Pacman, AUR via repositórios extras e atualizações contínuas. O BigLinux adiciona seus próprios repositórios <code>priority</code>, <code>testing</code>, <code>stable</code> e <code>extra</code>.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🗂️</div>
+          <h3>BTRFS + ZSTD</h3>
+          <p>Sistema de arquivos BTRFS com compactação ZSTD por padrão. Economiza espaço, ajuda no desempenho e permite snapshots automáticos.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🕘</div>
+          <h3>Snapshots e backups</h3>
+          <p>Timeshift e snapshots trabalham juntos. Com BTRFS, o sistema cria pontos de restauração em intervalos regulares para voltar atrás se algo quebrar.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🛒</div>
+          <h3>Pamac 12.5</h3>
+          <p>O novo gerenciador de pacotes do BigLinux, refeito por BigBruno em Rust/Cargo + GTK4/Libadwaita, substitui o Big Store e o antigo Pamac. Usa pacotes nativos, Flatpak e AppImage; o Big Store ficou apenas como pacote de transição.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Na prática</p>
+        <h2>As ferramentas que fazem o Big ser Big.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧰</div>
+          <h3>Central de Controle</h3>
+          <p>Reúne os melhores configuradores do Linux e ferramentas próprias em uma grade pesquisável por categoria, com guias para conectar Android e iOS por USB.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🔧</div>
+          <h3>Big Driver Manager</h3>
+          <p>Detecta o hardware e instala drivers: vídeo NVIDIA, variantes Mesa (Stable, Amber, TKG-Stable, TKG-Git), kernels LTS, RT e Xanmod, firmware, Wi-Fi, impressora e scanner.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>BigLinux Theme Manager</h3>
+          <p>Escolhe temas claros ou escuros e layouts de desktop pré-configurados, com visualização antes de aplicar em Plasma, GTK e Qt — no LiveCD ou no sistema instalado.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🖥️</div>
+          <h3>Seis layouts de desktop</h3>
+          <p>CLASSIC, NEW, MODERN, K-UNITY, NEXT-G e DESK-X: do painel tradicional ao dock centralizado com efeito de onda, todos disponíveis na Central de Controle.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎙️</div>
+          <h3>BigLinux Microphone</h3>
+          <p>Redução de ruído por IA no microfone com modelos neurais, equalizador, gate, cancelamento de eco e efeitos de voz. Pode filtrar o áudio do sistema também.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">💾</div>
+          <h3>BigLinux Swap Manager</h3>
+          <p>Configura ZRAM, zswap e arquivos de swap visualmente, com gráfico de uso de RAM e swap e modo automático recomendado para o biglinux-systemd-swap.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🌐</div>
+          <h3>Big WebApps</h3>
+          <p>Transforma qualquer site em um app de desktop com janela, ícone e perfil de navegador próprios. Detecta título e favicon automaticamente e permite importar/exportar.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🛡️</div>
+          <h3>Big Parental Controls</h3>
+          <p>Contas supervisionadas com perfis de idade do ECA Digital, bloqueio de apps, limites de horário, filtro web por DNS e histórico local. Nada de conta na nuvem.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🔎</div>
+          <h3>BigOCRPDF</h3>
+          <p>OCR de PDF e imagens com RapidOCR e OpenVINO, mais de 130 idiomas, PDF pesquisável/PDF-A e editor para mesclar, dividir, girar e reorganizar páginas.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📺</div>
+          <h3>BigNetScreen</h3>
+          <p>Leva a tela inteira, uma janela ou uma tela virtual para Chromecast, Miracast, TVs DLNA ou qualquer navegador da rede, com QR code e PIN.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📷</div>
+          <h3>BigCam</h3>
+          <p>Usa câmera USB, DSLR, de rede, PipeWire ou até o celular pelo navegador como webcam, com 14 efeitos OpenCV e saída de câmera virtual.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧯</div>
+          <h3>BigLinux GRUB Restore</h3>
+          <p>No pendrive Live, diagnostica e repara o GRUB com fluxo guiado, valida alvos EFI/BIOS, detecta BTRFS e <code>/boot</code> separado e oferece chroot interativo.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">⚙️</div>
+          <h3>Ajustes Gerais</h3>
+          <p>Utilitário GTK4 que reúne opções compatíveis do BigLinux e ações auxiliares sem terminal, pedindo privilégios via polkit quando precisa.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">👋</div>
+          <h3>BigLinux Welcome</h3>
+          <p>Tour de primeiro login com escolha entre 10 navegadores, pareamento do KDE Connect por QR code, atalhos para drivers/hardware e controle de autostart.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Ashyterm</h3>
+          <p>Terminal GTK4 com perfis SSH integrados, gerenciamento de arquivos, segredos via libsecret e suporte a arquivos 7z. Virou terminal padrão no BigLinux e no BigCommunity.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎮</div>
+          <h3>Big Remote Play</h3>
+          <p>Compartilha o desktop ou só a janela do jogo com Sunshine, conecta via Moonlight e cria rede privada com Tailscale, Headscale ou ZeroTier. Controle pelo celular e até quatro dispositivos.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📸</div>
+          <h3>Big Shot</h3>
+          <p>Captura e gravação de tela integradas ao GNOME Shell e ao Cinnamon, com 16 ferramentas de anotação, OCR Tesseract, webcam sobreposta e codificação por GPU.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎙️</div>
+          <h3>BigRecorder</h3>
+          <p>Gravador de voz local em Rust + GTK4: forma de onda, corte, equalizador de 10 bandas, efeitos de voz e exportação em WAV, MP3, Opus e FLAC.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🖼️</div>
+          <h3>AshyWall</h3>
+          <p>Biblioteca de papéis de parede para GNOME com fontes locais e online, coleções, troca automática e leitor RSS opcional.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🔐</div>
+          <h3>Ashy Pass</h3>
+          <p>Gerenciador de senhas local em GTK4 com Argon2 + AES-256, gerador de senhas e frases EFF, importação/exportação CSV e backup em nuvem criptografado.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🎛️</div>
+          <h3>Big Gnome Center</h3>
+          <p>Centro de aparência do BigCommunity GNOME: seis layouts, fontes, cores de destaque, efeitos, Frosted Glass, extensões e backups do dconf.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📋</div>
+          <h3>Big Clipboard</h3>
+          <p>Histórico de área de transferência para GNOME com busca, notas em Markdown, assuntos, etiquetas coloridas e atalho Super+Shift+V.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>AppImage Creator</h3>
+          <p>Transforma qualquer app Linux em AppImage usando contêineres Distrobox, com detecção de dependências, múltiplos lançadores e atualização embutida.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">✍️</div>
+          <h3>Tac Writer</h3>
+          <p>Assistente de escrita acadêmica baseado na Técnica de Argumentação Continuada, com blocos guiados, Pomodoro, biblioteca de projetos e revisão por IA.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🧩</div>
+          <h3>BigBashView</h3>
+          <p>A ferramenta histórica que renderiza scripts (Bash, Python, Ruby, Perl, PHP) em uma janela web com HTML, CSS e JavaScript. Usada até hoje em várias telas.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">📊</div>
+          <h3>Hardware e rede</h3>
+          <p>Big Hardware Info e Big Network Info geram relatórios de hardware e diagnóstico de rede, com exportação em HTML ou PDF para pedir ajuda no fórum.</p>
+        </article>
+        <article class="card tilt" data-tilt>
+          <div class="card-icon" aria-hidden="true">🔐</div>
+          <h3>Foco em privacidade</h3>
+          <p>Controles parentais locais, sem conta na nuvem; IA local no BigLinux Settings; o projeto não coleta dados pessoais da instalação. Software livre e gratuito.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Para rodar</p>
+          <h2>Requisitos do sistema</h2>
+          <table>
+            <thead>
+              <tr><th>Item</th><th>Mínimo</th><th>Recomendado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Processador</td><td>64 bits Intel ou AMD</td><td>64 bits Intel ou AMD</td></tr>
+              <tr><td>Memória</td><td>2 GB</td><td>8 GB ou mais</td></tr>
+              <tr><td>Armazenamento</td><td>10 GB</td><td>40 GB ou mais</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Funciona em Legacy e EFI. Em muitos hardwares é necessário desativar o Secure Boot na BIOS/UEFI. Não existe versão 32 bits.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Formatos e programas</p>
+          <h2>O que roda aqui?</h2>
+          <p class="lead">Por padrão, o BigLinux usa pacotes nativos (pacman), Flatpak e AppImage. Também tem conversor automático para arquivos <code>.deb</code> e <code>.rpm</code>.</p>
+          <div class="chip-row">
+            <span class="tag green">pacman / .tar.zst</span>
+            <span class="tag">Flatpak</span>
+            <span class="tag">AppImage</span>
+            <span class="tag yellow">.deb convertido</span>
+            <span class="tag yellow">.rpm convertido</span>
+          </div>
+          <p class="actions">
+            <a class="button" href="{{ url('/apps') }}">Ver os apps em detalhe</a>
+            <a class="button ghost" href="https://www.biglinux.com.br/pt-br/download">Baixar o BigLinux</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

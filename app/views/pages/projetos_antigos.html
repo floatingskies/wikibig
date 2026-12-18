@@ -1,0 +1,192 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="{{ url('/') }}">Início</a> / Projetos antigos</p>
+      <p class="eyebrow">Museu do Big</p>
+      <h1>O que ficou pelo caminho — e o que ainda está vivo.</h1>
+      <p class="lead">
+        Em 22 anos, o BigLinux trocou de base várias vezes, aposentou
+        ferramentas, criou outras e manteve algumas até hoje. Conhecer esse
+        legado ajuda a entender por que o sistema é do jeito que é — e evita
+        instalar ISO antiga achando que é boa ideia.
+      </p>
+      <div class="actions">
+        <a class="button" href="{{ url('/historia') }}">Linha do tempo completa</a>
+        <a class="button ghost" href="{{ url('/novidades') }}">O que é novo em 2025–2026</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Antes do Manjaro</p>
+        <h2>A era Kurumin, Ubuntu e Deepin.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2004</div>
+          <div class="timeline-card">
+            <h3>Kurumin — a base de tudo</h3>
+            <p>O BigLinux 1.x nasceu como modificação do Kurumin, do Carlos Morimoto, em mini CD. Bruno Gonçalves expandiu para um CD de 700 MB com suíte Office, Java e editor de imagens. O Kurumin foi descontinuado em 2008 e Morimoto recomendou o BigLinux como sucessor espiritual.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2005</div>
+          <div class="timeline-card">
+            <h3>BigLinux 2.x e o primeiro desktop 3D</h3>
+            <p>Ficou conhecido como a primeira distribuição com desktop 3D: janelas girando e transparentes. As séries 2.x chegaram a oferecer KDE, GNOME, IceWM e Fluxbox, além de webcam no MSN na 2.1. Muito programa junto gerou dor de cabeça nas atualizações.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2006</div>
+          <div class="timeline-card">
+            <h3>3.0: estabilidade e internet discada</h3>
+            <p>Base Debian/Ubuntu, suporte a gravação NTFS e um discador com provedores de acesso discado de vários estados do Brasil. Victor F. R. Neto ajudou a cadastrar os números; a conexão discada só saiu de vez no 12.04, em 2012.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2008</div>
+          <div class="timeline-card">
+            <h3>BigLinux 4.0, Big-Desktop e Compiz</h3>
+            <p>Lunimare criou o logotipo usado até hoje e ajudou no visual. O 4.0 trouxe oito temas já no boot, o Big-Desktop para criar temas e os efeitos do Compiz. Foi a última versão com o “desktop 3D” daquela geração.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2012</div>
+          <div class="timeline-card">
+            <h3>Kommander morre, BigBashView nasce</h3>
+            <p>Com o fim do KDE3, o Kommander — ferramenta usada para construir as telas do BigLinux — deixou de existir. Thomaz dos Reis criou o BigBashView, que renderiza scripts em uma WebView com HTML, CSS e JavaScript. Ele está vivo até 2026.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2012</div>
+          <div class="timeline-card">
+            <h3>União Livre e Kaiana</h3>
+            <p>Tentativa de unir distros brasileiras, liderada por Rafael Neri e Paulo Giovanni, que resultou no Kaiana 14.04 — quase um BigLinux 14.04. A iniciativa não atraiu outras distros e o Kaiana ficou dormente.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2017</div>
+          <div class="timeline-card">
+            <h3>BigLinux 7.10, base Deepin</h3>
+            <p>Única versão sem KDE: usava o desktop Deepin com Cinnamon. Foi um teste que trouxe menos diferenciais e dificuldades de manutenção com o KDE da época, levando o projeto de volta ao Debian/Ubuntu.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-card">
+            <h3>BigLinux 19.04 e o salto técnico</h3>
+            <p>Volta ao KDE Plasma com BTRFS + ZSTD, snapshots automáticos, mais de 30 webapps, interface para kernels, drivers e GRUB e suporte a DRM/Flash. O legado técnico dessa fase está no Big Driver Manager e no Big Linux Config atuais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Aposentados recentes</p>
+        <h2>Coisas que ainda aparecem em fóruns antigos.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🛒</div>
+          <h3>Big Store</h3>
+          <p>Interface em BigBashView que facilitava instalar e remover programas no BigLinux. Foi removido das ISOs do BigCommunity em 2025 e, em dezembro de 2026, virou pacote de transição: o <strong>Pamac</strong> o substitui e oferece a remoção.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>Pamac antigo / pamac-next</h3>
+          <p>O BigLinux usou o Pamac do Manjaro e builds intermediárias. O novo Pamac 12.5, refeito por BigBruno, substitui o <code>pamac-next</code>, traz GTK4/Libadwaita, CLI, serviço de sessão e plugins modulares.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>Big-Desktop</h3>
+          <p>Ferramenta da era 4.0 para criar temas completos. A função hoje é dividida entre o Theme Manager, o BigLinux Session and Themes e os layouts do Plasma.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🪟</div>
+          <h3>Kommander</h3>
+          <p>Ferramenta do KDE3 usada para montar as interfaces do BigLinux até 2012. Sumiu com o KDE3 e foi substituída pelo BigBashView.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💿</div>
+          <h3>Discador e internet discada</h3>
+          <p>O BigLinux 3.0 tinha cadastro de provedores de acesso discado. O recurso foi mantido até o 12.04 (2012), quando a internet banda larga já era padrão.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧊</div>
+          <h3>BigLinux 19.04 e Faça Você Mesmo</h3>
+          <p>ISOs antigas (12.04, 19.04, base Deepin) não têm suporte nem atualizações de segurança. Use só para curiosidade em máquina virtual, nunca como sistema principal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Mapeando o legado</p>
+        <h2>O que morreu, o que virou o quê.</h2>
+      </div>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr><th>Projeto antigo</th><th>O que era</th><th>Hoje</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Kurumin</td><td>Distro brasileira em mini CD, base do BigLinux 1.x</td><td>Descontinuado em 2008; BigLinux é o sucessor recomendado.</td></tr>
+            <tr><td>Kommander</td><td>Ferramenta de telas do KDE3</td><td>Substituído pelo BigBashView.</td></tr>
+            <tr><td>BigBashView</td><td>Scripts + HTML/JS/CSS em WebView</td><td>Vivo: pacote 3.8.1 (2026), usado em várias telas do BigLinux.</td></tr>
+            <tr><td>Big-Desktop</td><td>Criador de temas da era 4.0</td><td>Theme Manager + layouts do Plasma.</td></tr>
+            <tr><td>União Livre / Kaiana</td><td>Tentativa de distro-sombrinha brasileira</td><td>Dormente; ideia de união permanece no espírito comunitário.</td></tr>
+            <tr><td>Big Store</td><td>Loja em BigBashView</td><td>Substituído pelo novo Pamac; pacote de transição em 2026.</td></tr>
+            <tr><td>Pamac 10/11 antigo</td><td>Gerenciador herdado do Manjaro</td><td>Pamac 12.5 do BigLinux, mantido por BigBruno.</td></tr>
+            <tr><td>Discador</td><td>Conexão internet discada</td><td>Removido no 12.04 (2012).</td></tr>
+            <tr><td>Ambientes do 2.x</td><td>KDE, GNOME, IceWM e Fluxbox</td><td>KDE Plasma no BigLinux; XFCE/GNOME/Cinnamon no BigCommunity.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Por que estudar o passado</p>
+          <h2>O legado está no código de hoje.</h2>
+          <ul class="source-list">
+            <li><strong>BigBashView</strong> ainda sustenta telas e ferramentas do BigLinux; entender HTML/JS/CSS ajuda a mexer nelas.</li>
+            <li><strong>A migração de base</strong> explica por que o sistema usa pacman hoje e por que o conversor de .deb/rpm é tão importante para programas brasileiros.</li>
+            <li><strong>BTRFS + ZSTD</strong> não nasceu no Manjaro: veio do 19.04 e amadureceu na base nova.</li>
+            <li><strong>O foco em facilidade gráfica</strong> vem do Kurumin e da era Big-Desktop; está no BigControlCenter e nos apps GTK4.</li>
+            <li><strong>O BigCommunity</strong> herda a ideia do União Livre: gente diferente usando o mesmo ecossistema.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Fontes</p>
+          <h2>Para conferir.</h2>
+          <ul class="source-list">
+            <li><a href="https://wiki.biglinux.com.br/pt-br/historia-do-biglinux">Wiki BigLinux — A História do BigLinux</a></li>
+            <li><a href="https://www.biglinux.com.br/pt-br/about/timeline">BigLinux — linha do tempo oficial</a></li>
+            <li><a href="https://archiveos.org/big/">ArchiveOS — Big Linux</a></li>
+            <li><a href="https://www.vivaolinux.com.br/artigo/Entrevista-com-Bruno-Goncalves-desenvolvedor-do-BigLinux">Entrevista com Bruno Gonçalves (Viva o Linux, 2009)</a></li>
+            <li><a href="https://github.com/biglinux/bigbashview">biglinux/bigbashview</a></li>
+            <li><a href="https://github.com/biglinux/big-store">biglinux/big-store</a></li>
+            <li><a href="https://br-linux.org/wparchive/2009/carlos-morimoto-declara-o-fim-do-kurumin-ng.php">Morimoto declara o fim do Kurumin NG e recomenda o BigLinux</a></li>
+            <li><a href="{{ url('/fontes') }}">Página de fontes desta wiki</a></li>
+          </ul>
+          <p class="actions">
+            <a class="button" href="{{ url('/historia') }}">História completa</a>
+            <a class="button ghost" href="{{ url('/novidades') }}">Novidades 2025–2026</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
